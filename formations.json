@@ -1,0 +1,2241 @@
+{
+ "version": "2026-12-03",
+ "source": "CLTOOLS (Conrad · Lalain) — formations, formations requises et effectifs ; noms : vehicle_types.json (op112)",
+ "schoolings": {
+  "Sapeurs-pompiers": [
+   {
+    "key": "gw_gefahrgut",
+    "caption": "Véhicules risques chimiques",
+    "duration": "3 jours",
+    "staffList": "Véhicules risques chimiques"
+   },
+   {
+    "key": "elw2",
+    "caption": "Commandement mobile",
+    "duration": "5 jours",
+    "staffList": "Commandement mobile"
+   },
+   {
+    "key": "arff",
+    "caption": "SSLIA",
+    "duration": "5 jours",
+    "staffList": "SSLIA"
+   },
+   {
+    "key": "gw_wasserrettung",
+    "caption": "SAV - Sauvetage Aquatique",
+    "duration": "3 jours",
+    "staffList": "SAV - Sauvetage Aquatique"
+   },
+   {
+    "key": "ocean_navigation",
+    "caption": "Certificat de surveillance et sauvetage aquatique",
+    "duration": "5 jours",
+    "staffList": "Certificat de surveillance et sauvetage aquatique"
+   },
+   {
+    "key": "gw_hoehenrettung",
+    "caption": "IMP - Intervention en Milieu Périlleux",
+    "duration": "4 jours",
+    "staffList": "IMP - Intervention en Milieu Périlleux"
+   },
+   {
+    "key": "gw_taucher",
+    "caption": "PLG - Plongeur",
+    "duration": "5 jours",
+    "staffList": "PLG - Plongeur"
+   },
+   {
+    "key": "critical_care",
+    "caption": "Médecin",
+    "duration": "5 jours",
+    "staffList": "Médecin"
+   },
+   {
+    "key": "decontamination_radiology",
+    "caption": "Formation risques radiologiques",
+    "duration": "4 jours",
+    "staffList": "Formation risques radiologiques"
+   },
+   {
+    "key": "railway_fire",
+    "caption": "Conducteur de train",
+    "duration": "5 jours",
+    "staffList": "Conducteur de train"
+   },
+   {
+    "key": "railway_electronics",
+    "caption": "Télépilote robotique",
+    "duration": "4 jours",
+    "staffList": "Télépilote robotique"
+   },
+   {
+    "key": "railway_exploration",
+    "caption": "Certification exploration longue durée",
+    "duration": "4 jours",
+    "staffList": "Certification exploration longue durée"
+   },
+   {
+    "key": "railway_mining",
+    "caption": "Extraction en milieux dangereux",
+    "duration": "4 jours",
+    "staffList": "Extraction en milieux dangereux"
+   }
+  ],
+  "SAMU": [
+   {
+    "key": "orgl",
+    "caption": "DSM",
+    "duration": "7 jours",
+    "staffList": "DSM"
+   },
+   {
+    "key": "critical_care",
+    "caption": "Médecin",
+    "duration": "5 jours",
+    "staffList": "Médecin"
+   }
+  ],
+  "Police": [
+   {
+    "key": "polizeihubschrauber",
+    "caption": "Licence de Pilote",
+    "duration": "7 jours",
+    "staffList": "Licence de Pilote"
+   },
+   {
+    "key": "swat",
+    "caption": "Formation d'intervention d'élite",
+    "duration": "3 jours",
+    "staffList": "Formation d'intervention d'élite"
+   },
+   {
+    "key": "k9",
+    "caption": "Maître chien",
+    "duration": "5 jours",
+    "staffList": "Maître chien"
+   },
+   {
+    "key": "police_motorcycle",
+    "caption": "Formation Motocycliste",
+    "duration": "3 jours",
+    "staffList": "Formation Motocycliste"
+   },
+   {
+    "key": "riot_police_command",
+    "caption": "Commandement Mobile",
+    "duration": "7 jours",
+    "staffList": "Commandement Mobile"
+   },
+   {
+    "key": "police_wasserwerfer",
+    "caption": "Lanceur d'eau",
+    "duration": "7 jours",
+    "staffList": "Lanceur d'eau"
+   },
+   {
+    "key": "riot_police_equipment",
+    "caption": "Armurier",
+    "duration": "7 jours",
+    "staffList": "Armurier"
+   },
+   {
+    "key": "swat_physician",
+    "caption": "Formation de médecin d'intervention",
+    "duration": "5 jours",
+    "staffList": "Formation de médecin d'intervention"
+   },
+   {
+    "key": "swat_negotiation",
+    "caption": "Formation de négociateur",
+    "duration": "5 jours",
+    "staffList": "Formation de négociateur"
+   },
+   {
+    "key": "police_monitoring",
+    "caption": "Surveillance et intervention",
+    "duration": "5 jours",
+    "staffList": "Surveillance et intervention"
+   },
+   {
+    "key": "police_rapid_patrol",
+    "caption": "Intervention rapide",
+    "duration": "5 jours",
+    "staffList": "Intervention rapide"
+   },
+   {
+    "key": "criminal_investigation",
+    "caption": "Technicien en identification criminelle",
+    "duration": "5 jours",
+    "staffList": "Technicien en identification criminelle"
+   },
+   {
+    "key": "police_law",
+    "caption": "Officier de police judiciaire",
+    "duration": "5 jours",
+    "staffList": "Officier de police judiciaire"
+   },
+   {
+    "key": "mountain_rescue",
+    "caption": "Brevet de Sauvetage en Montagne",
+    "duration": "3 jours",
+    "staffList": "Brevet de Sauvetage en Montagne"
+   },
+   {
+    "key": "mountain_rescue_medic",
+    "caption": "Médecine d'urgence de sauvetage en montagne",
+    "duration": "5 jours",
+    "staffList": "Médecine d'urgence de sauvetage en montagne"
+   },
+   {
+    "key": "mountain_rescue_drone",
+    "caption": "Formation des opérateurs de drones",
+    "duration": "5 jours",
+    "staffList": "Formation des opérateurs de drones"
+   },
+   {
+    "key": "mountain_rescue_helicopter_trailer",
+    "caption": "Formation d'opérateur de remorque d'hélicoptère",
+    "duration": "5 jours",
+    "staffList": "Formation d'opérateur de remorque d'hélicoptère"
+   },
+   {
+    "key": "judicial_police_officer",
+    "caption": "Agent de Police Judiciaire Adjoint",
+    "duration": "5 jours",
+    "staffList": "Agent de Police Judiciaire Adjoint"
+   },
+   {
+    "key": "police_horse",
+    "caption": "Agent équestre – Galop 5",
+    "duration": "5 jours",
+    "staffList": "Agent équestre – Galop 5"
+   }
+  ],
+  "Sécurité civile": [
+   {
+    "key": "intervention_pilot",
+    "caption": "Formation Pilote d'Intervention",
+    "duration": "5 jours",
+    "staffList": "Formation Pilote d'Intervention"
+   },
+   {
+    "key": "coastal_rescue",
+    "caption": "BNSSA",
+    "duration": "5 jours",
+    "staffList": "BNSSA"
+   },
+   {
+    "key": "law_enforcement_marine",
+    "caption": "Accréditation nautique",
+    "duration": "3 jours",
+    "staffList": "Accréditation nautique"
+   },
+   {
+    "key": "ocean_navigation",
+    "caption": "Certificat de surveillance et sauvetage aquatique",
+    "duration": "5 jours",
+    "staffList": "Certificat de surveillance et sauvetage aquatique"
+   },
+   {
+    "key": "airborne_firefighting",
+    "caption": "Formation de mécanicien",
+    "duration": "5 jours",
+    "staffList": "Formation de mécanicien"
+   },
+   {
+    "key": "disaster_response_command",
+    "caption": "Commandement de crise RIISC",
+    "duration": "5 jours",
+    "staffList": "Commandement de crise RIISC"
+   },
+   {
+    "key": "decontamination_chemicals",
+    "caption": "Formation risques chimiques",
+    "duration": "4 jours",
+    "staffList": "Formation risques chimiques"
+   },
+   {
+    "key": "decontamination_radiology",
+    "caption": "Formation risques radiologiques",
+    "duration": "4 jours",
+    "staffList": "Formation risques radiologiques"
+   },
+   {
+    "key": "fbi_bomb_tech",
+    "caption": "Formation démineur",
+    "duration": "7 jours",
+    "staffList": "Formation démineur"
+   },
+   {
+    "key": "bomb_drone",
+    "caption": "Formation pilote à distance",
+    "duration": "4 jours",
+    "staffList": "Formation pilote à distance"
+   },
+   {
+    "key": "disaster_response",
+    "caption": "Sauvetage et déblaiement",
+    "duration": "4 jours",
+    "staffList": "Sauvetage et déblaiement"
+   },
+   {
+    "key": "rescue_dogs",
+    "caption": "Formation équipe cynophile",
+    "duration": "3 jours",
+    "staffList": "Formation équipe cynophile"
+   }
+  ]
+ },
+ "vehicles": {
+  "0": {
+   "caption": "FPT",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "1": {
+   "caption": "FPTL",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "2": {
+   "caption": "EPA",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2
+   }
+  },
+  "3": {
+   "caption": "VLCG",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1
+   }
+  },
+  "4": {
+   "caption": "VSRM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "5": {
+   "caption": "ASSU",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "6": {
+   "caption": "CCGC",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2
+   }
+  },
+  "7": {
+   "caption": "VIRT",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 1,
+    "max": 4,
+    "training": {
+     "Sapeurs-pompiers": {
+      "gw_gefahrgut": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "8": {
+   "caption": "Véhicule de patrouille",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "9": {
+   "caption": "HéliSMUR",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 5,
+   "staff": {
+    "min": 3,
+    "max": 5,
+    "training": {
+     "Sapeurs-pompiers": {
+      "critical_care": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "10": {
+   "caption": "VAR",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "11": {
+   "caption": "VPC",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 1,
+    "max": 6,
+    "training": {
+     "Sapeurs-pompiers": {
+      "elw2": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "12": {
+   "caption": "FPTSR",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "13": {
+   "caption": "VTU",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "14": {
+   "caption": "VGRIMP-VSMPM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 5,
+   "staff": {
+    "min": 2,
+    "max": 5,
+    "training": {
+     "Sapeurs-pompiers": {
+      "gw_hoehenrettung": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "15": {
+   "caption": "BEA",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "16": {
+   "caption": "VPL",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 3,
+    "max": 3,
+    "training": {
+     "Sapeurs-pompiers": {
+      "gw_taucher": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "17": {
+   "caption": "BLS",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "18": {
+   "caption": "Choucas",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Police": {
+      "polizeihubschrauber": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "19": {
+   "caption": "Equipe cynophile",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Police": {
+      "k9": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "20": {
+   "caption": "Unité motocycliste",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1,
+    "training": {
+     "Police": {
+      "police_motorcycle": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "21": {
+   "caption": "CCFS",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "22": {
+   "caption": "CCFM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "23": {
+   "caption": "CCFL",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "24": {
+   "caption": "VLHR",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1
+   }
+  },
+  "25": {
+   "caption": "VSAV",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 3,
+    "max": 3
+   }
+  },
+  "26": {
+   "caption": "VL SSSM",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Sapeurs-pompiers": {
+      "critical_care": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "27": {
+   "caption": "VLM",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 3,
+    "max": 3,
+    "training": {
+     "Sapeurs-pompiers": {
+      "critical_care": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "28": {
+   "caption": "AR",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 3,
+    "max": 3,
+    "training": {
+     "Sapeurs-pompiers": {
+      "critical_care": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "29": {
+   "caption": "PC DSM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3,
+    "training": {
+     "SAMU": {
+      "orgl": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "30": {
+   "caption": "Ambulance Type A",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  "31": {
+   "caption": "VTP SP",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 9,
+   "staff": {
+    "min": 1,
+    "max": 9
+   }
+  },
+  "32": {
+   "caption": "CCRL",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "33": {
+   "caption": "CCRM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 2,
+    "max": 6
+   }
+  },
+  "34": {
+   "caption": "CCRSR",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 2,
+    "max": 6
+   }
+  },
+  "35": {
+   "caption": "FMOGP",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "36": {
+   "caption": "CDHR",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "37": {
+   "caption": "FDGP",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "38": {
+   "caption": "MPR",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "39": {
+   "caption": "VR",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 1,
+    "max": 6
+   }
+  },
+  "40": {
+   "caption": "VCT",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 1,
+    "max": 4,
+    "training": {
+     "Police": {
+      "riot_police_command": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "41": {
+   "caption": "RAM",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Police": {
+      "riot_police_equipment": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "42": {
+   "caption": "VTP CRS",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  "43": {
+   "caption": "ELE",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 1,
+    "max": 3,
+    "training": {
+     "Police": {
+      "police_wasserwerfer": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "44": {
+   "caption": "ReBP",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "45": {
+   "caption": "VAT",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2
+   }
+  },
+  "46": {
+   "caption": "Buggy",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Sécurité civile": {
+      "coastal_rescue": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "47": {
+   "caption": "CSL",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sécurité civile": {
+      "coastal_rescue": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "48": {
+   "caption": "CTT",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 8,
+   "staff": {
+    "min": 2,
+    "max": 8,
+    "training": {
+     "Sapeurs-pompiers": {
+      "ocean_navigation": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "49": {
+   "caption": "VCSM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 2,
+    "max": 6,
+    "training": {
+     "Sécurité civile": {
+      "law_enforcement_marine": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "50": {
+   "caption": "Dragon",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 5,
+   "staff": {
+    "min": 2,
+    "max": 5,
+    "training": {
+     "Sécurité civile": {
+      "intervention_pilot": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "51": {
+   "caption": "VIM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sapeurs-pompiers": {
+      "arff": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "52": {
+   "caption": "VSA",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3,
+    "training": {
+     "Sapeurs-pompiers": {
+      "arff": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "53": {
+   "caption": "MAH",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sapeurs-pompiers": {
+      "arff": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "54": {
+   "caption": "VIRP",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Sapeurs-pompiers": {
+      "arff": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "55": {
+   "caption": "VLCM",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Sapeurs-pompiers": {
+      "arff": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "56": {
+   "caption": "VPCE SP",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "57": {
+   "caption": "CEEP",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "58": {
+   "caption": "Pélican",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sécurité civile": {
+      "intervention_pilot": {
+       "min": 1
+      },
+      "airborne_firefighting": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "59": {
+   "caption": "Dash Milan",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sécurité civile": {
+      "intervention_pilot": {
+       "min": 1
+      },
+      "airborne_firefighting": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "60": {
+   "caption": "HBE",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sécurité civile": {
+      "intervention_pilot": {
+       "min": 1
+      },
+      "airborne_firefighting": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "61": {
+   "caption": "MaGec",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 2,
+    "max": 6,
+    "training": {
+     "Sécurité civile": {
+      "disaster_response_command": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "62": {
+   "caption": "VDIP",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Sécurité civile": {
+      "decontamination_chemicals": {
+       "min": 1
+      }
+     },
+     "Sapeurs-pompiers": {
+      "decontamination_radiology": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "63": {
+   "caption": "CEDM",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "64": {
+   "caption": "VDSC",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Sécurité civile": {
+      "fbi_bomb_tech": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "65": {
+   "caption": "TEODOR",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sécurité civile": {
+      "bomb_drone": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "66": {
+   "caption": "VTPSC",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 9,
+   "staff": {
+    "min": 1,
+    "max": 9
+   }
+  },
+  "67": {
+   "caption": "CESD",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "68": {
+   "caption": "VEC",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Sécurité civile": {
+      "rescue_dogs": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "69": {
+   "caption": "MSAV-SEV",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "70": {
+   "caption": "MAI",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "71": {
+   "caption": "UPM",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "72": {
+   "caption": "UFR",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  "73": {
+   "caption": "VPCE RIISC",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3,
+    "training": {
+     "Sécurité civile": {
+      "disaster_response": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "74": {
+   "caption": "Fortress 200",
+   "isTrailer": false,
+   "minPersonnel": 6,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 6,
+    "max": 6,
+    "training": {
+     "Police": {
+      "swat": {
+       "min": 5
+      },
+      "swat_physician": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "75": {
+   "caption": "Sherpa Light APC",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6,
+    "training": {
+     "Police": {
+      "swat": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "76": {
+   "caption": "VDN",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Police": {
+      "swat_negotiation": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "77": {
+   "caption": "SA 330 PUMA",
+   "isTrailer": false,
+   "minPersonnel": 8,
+   "maxPersonnel": 8,
+   "staff": {
+    "min": 8,
+    "max": 8,
+    "training": {
+     "Police": {
+      "polizeihubschrauber": {
+       "min": 2
+      },
+      "swat": {
+       "min": 6
+      }
+     }
+    }
+   }
+  },
+  "78": {
+   "caption": "VPI",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "79": {
+   "caption": "Vehicule banalisé",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Police": {
+      "police_monitoring": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "80": {
+   "caption": "Vehicule d'identification criminelle",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Police": {
+      "criminal_investigation": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "81": {
+   "caption": "Équipe rapide d'intervention",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Police": {
+      "police_rapid_patrol": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "82": {
+   "caption": "Choucas PGHM",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 5,
+   "staff": {
+    "min": 4,
+    "max": 5,
+    "training": {
+     "Police": {
+      "polizeihubschrauber": {
+       "min": 1
+      },
+      "mountain_rescue": {
+       "min": 3
+      }
+     }
+    }
+   }
+  },
+  "83": {
+   "caption": "QUAD Montagne",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Police": {
+      "mountain_rescue": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "84": {
+   "caption": "Drone de secours en montagne",
+   "isTrailer": false,
+   "minPersonnel": 0,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 0,
+    "max": 1,
+    "training": {
+     "Police": {
+      "mountain_rescue_drone": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "85": {
+   "caption": "Choucas Sauvetage médicalisé EC-145",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 3,
+    "max": 4,
+    "training": {
+     "Police": {
+      "polizeihubschrauber": {
+       "min": 1
+      },
+      "mountain_rescue": {
+       "min": 1
+      },
+      "mountain_rescue_medic": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "86": {
+   "caption": "VTT 4X4",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Police": {
+      "mountain_rescue": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "87": {
+   "caption": "Moto-neige",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "88": {
+   "caption": "Equipes Cynos PGHM",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Police": {
+      "k9": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "89": {
+   "caption": "CEPC: Cellule poste de commandement",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "elw2": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "90": {
+   "caption": "CMIC: Cellule mobile d'intervention chimique",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "gw_gefahrgut": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "91": {
+   "caption": "CEDEV: Cellule Dévidoir",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "92": {
+   "caption": "CEEM: Cellule Emulseur",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "93": {
+   "caption": "CEAR: Cellule Assistance Respiratoire",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "94": {
+   "caption": "CENOVI: Cellule NOmbreuses VIctimes",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "critical_care": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "95": {
+   "caption": "CCFS (R.I.I.S.C.)",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "96": {
+   "caption": "CCFM (R.I.I.S.C.)",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "97": {
+   "caption": "CCFL (R.I.I.S.C.)",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4
+   }
+  },
+  "98": {
+   "caption": "RLC: Remorque Lance Canon",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "99": {
+   "caption": "CEREV: Cellule Respiratoire Eclairage et Ventilation",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "100": {
+   "caption": "CEDEPOL: Cellule Depollution",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "101": {
+   "caption": "CMIR: Cellule Radiologique",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "decontamination_radiology": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "102": {
+   "caption": "CESR: Cellule secours routiers",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "103": {
+   "caption": "CEFSP: Cellule Feux Spéciaux",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "104": {
+   "caption": "CETRAN: Cellule Transport",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "105": {
+   "caption": "RMV: Remorque Moto Ventilateur",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "106": {
+   "caption": "RMP: Remorque poudre",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "107": {
+   "caption": "CESD: Cellule Sauvetage et déblaiement",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sécurité civile": {
+      "disaster_response": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "108": {
+   "caption": "CEEP: Cellule pompage",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "109": {
+   "caption": "MAI:Module Assistance Inondations",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "110": {
+   "caption": "MSA-SEV: Module Sauvetage aquatique de victimes – Sauvetage en eaux vives",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "ocean_navigation": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "111": {
+   "caption": "UPM: Unité de Pompage Mobile",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "112": {
+   "caption": "CEDM: Cellule de décontamination de masse",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "113": {
+   "caption": "FPTSR-RR",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_fire": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "114": {
+   "caption": "Vehicule Rail Route",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 3,
+    "max": 4,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_fire": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "115": {
+   "caption": "ELRR",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_fire": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "116": {
+   "caption": "CHENILLETTES - CHEN",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "117": {
+   "caption": "VGPA",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_electronics": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "118": {
+   "caption": "LORRY",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "119": {
+   "caption": "NEF",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "120": {
+   "caption": "VGELD",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_exploration": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "121": {
+   "caption": "FGELD",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_exploration": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "122": {
+   "caption": "VGREX",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 2,
+    "max": 4,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_mining": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "123": {
+   "caption": "VAPR",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 1,
+    "max": 2,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_electronics": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "124": {
+   "caption": "FPTL-TU",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "125": {
+   "caption": "FPTGP-TU",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "126": {
+   "caption": "VTU-TU",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "127": {
+   "caption": "CCR-TU",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "128": {
+   "caption": "VPR-TU",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 4,
+   "staff": {
+    "min": 1,
+    "max": 4,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_electronics": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "129": {
+   "caption": "VSAV-TU",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  "130": {
+   "caption": "COLOSSUS",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_electronics": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "131": {
+   "caption": "MULE",
+   "isTrailer": true,
+   "minPersonnel": 0,
+   "maxPersonnel": 0,
+   "staff": {
+    "min": 0,
+    "max": 0,
+    "training": {
+     "Sapeurs-pompiers": {
+      "railway_electronics": {
+       "min": 1
+      }
+     }
+    }
+   }
+  },
+  "132": {
+   "caption": "VLHR (R.I.I.S.C.)",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1
+   }
+  },
+  "133": {
+   "caption": "FSR",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "134": {
+   "caption": "FPTGP",
+   "isTrailer": false,
+   "minPersonnel": 4,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 4,
+    "max": 6
+   }
+  },
+  "135": {
+   "caption": "Voiture de patrouille (PM)",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Police": {
+      "judicial_police_officer": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "136": {
+   "caption": "Équipe cynophile (PM)",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 2,
+   "staff": {
+    "min": 2,
+    "max": 2,
+    "training": {
+     "Police": {
+      "k9": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "137": {
+   "caption": "VTT (PM)",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1,
+    "training": {
+     "Police": {
+      "judicial_police_officer": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "138": {
+   "caption": "Unité motocycliste (PM)",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1,
+    "training": {
+     "Police": {
+      "police_motorcycle": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "139": {
+   "caption": "Scooter (PM)",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1,
+    "training": {
+     "Police": {
+      "police_motorcycle": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "140": {
+   "caption": "Brigade équestre (PM)",
+   "isTrailer": false,
+   "minPersonnel": 1,
+   "maxPersonnel": 1,
+   "staff": {
+    "min": 1,
+    "max": 1,
+    "training": {
+     "Police": {
+      "police_horse": {
+       "all": true
+      }
+     }
+    }
+   }
+  },
+  "141": {
+   "caption": "Fourgon cellulaire",
+   "isTrailer": false,
+   "minPersonnel": 2,
+   "maxPersonnel": 3,
+   "staff": {
+    "min": 2,
+    "max": 3
+   }
+  },
+  "142": {
+   "caption": "Fourgon de patrouille",
+   "isTrailer": false,
+   "minPersonnel": 3,
+   "maxPersonnel": 6,
+   "staff": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ }
+}
