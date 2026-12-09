@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 1,
+    "version": 2,
     "generated": "2026-12-09",
-    "description": "Extensions achetables par groupe de bâtiments, avec leur prix en crédits"
+    "description": "Extensions achetables par groupe de bâtiments, avec leur prix en crédits (max : nombre maximum pour les emplacements de cellule ; school : groupe d'écoles)"
   },
   "data": {
     "centre_secours": {
@@ -38,7 +38,8 @@
         },
         {
           "caption": "Emplacement pour cellule",
-          "price": 100000
+          "price": 100000,
+          "max": 15
         },
         {
           "caption": "Supports de poudre et de dioxyde de carbone",
@@ -60,7 +61,8 @@
           "caption": "Extension pour Modules véhicule de tunnel",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "hopital": {
       "label": "Hôpital",
@@ -148,7 +150,8 @@
           "caption": "Oncologie",
           "price": 100000
         }
-      ]
+      ],
+      "school": false
     },
     "ecole_pompiers": {
       "label": "École des pompiers",
@@ -171,7 +174,8 @@
           "label": "Salle supplémentaire 3",
           "price": 400000
         }
-      ]
+      ],
+      "school": true
     },
     "ecole_ambulanciere": {
       "label": "École Ambulancière",
@@ -194,7 +198,8 @@
           "label": "Salle supplémentaire 3",
           "price": 400000
         }
-      ]
+      ],
+      "school": true
     },
     "ecole_police": {
       "label": "École de police",
@@ -217,7 +222,8 @@
           "label": "Salle supplémentaire 3",
           "price": 400000
         }
-      ]
+      ],
+      "school": true
     },
     "poste_police": {
       "label": "Poste de police",
@@ -290,7 +296,8 @@
           "caption": "Service de transfert des détenus",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "prison": {
       "label": "Prison",
@@ -400,7 +407,8 @@
           "caption": "Grande prison",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "crs": {
       "label": "Compagnie de CRS",
@@ -416,7 +424,8 @@
           "caption": "Escadron de haute montagne",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "ecole_sauvetage": {
       "label": "École de Sauvetage",
@@ -439,7 +448,8 @@
           "label": "Salle supplémentaire 3",
           "price": 400000
         }
-      ]
+      ],
+      "school": true
     },
     "heliport_sc": {
       "label": "Héliport Sécurité Civile",
@@ -522,7 +532,8 @@
           "label": "Avion bombardier complémentaire 4",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "riisc": {
       "label": "R.I.I.S.C.",
@@ -552,9 +563,11 @@
         },
         {
           "caption": "Emplacement de cellule supplémentaire",
-          "price": 100000
+          "price": 100000,
+          "max": 5
         }
-      ]
+      ],
+      "school": false
     },
     "gign": {
       "label": "GIGN",
@@ -570,7 +583,8 @@
           "caption": "Négociateur",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "pghm": {
       "label": "PGHM",
@@ -586,7 +600,8 @@
           "caption": "Chiens de sauvetage (PGHM)",
           "price": 350000
         }
-      ]
+      ],
+      "school": false
     },
     "dag": {
       "label": "Héliport DAG",
@@ -598,7 +613,8 @@
           "caption": "Peloton de DAG - Drone",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     },
     "police_municipale": {
       "label": "Police Municipale",
@@ -614,7 +630,8 @@
           "caption": "Brigade équestre",
           "price": 200000
         }
-      ]
+      ],
+      "school": false
     }
   }
 }

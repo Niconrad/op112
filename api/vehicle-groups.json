@@ -1,12 +1,14 @@
 {
   "meta": {
-    "version": 1,
+    "version": 2,
     "generated": "2026-12-09",
-    "description": "Véhicules achetables par groupe de bâtiments (ordre d'affichage)"
+    "description": "Véhicules achetables par groupe de bâtiments (ordre d'affichage), libellé court et emoji d'affichage, sans niveau, limites d'achat, emplacement de cellule"
   },
   "data": {
     "centre_secours": {
       "label": "Centre de secours / CPI",
+      "shortLabel": "Centre de secours",
+      "emoji": "🔴",
       "buildingTypes": [
         0,
         18
@@ -86,10 +88,15 @@
         126,
         127,
         129
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": "Emplacement pour cellule"
     },
     "poste_ambulancier": {
       "label": "Poste Ambulancier",
+      "shortLabel": "Ambulancier",
+      "emoji": "🟢",
       "buildingTypes": [
         2,
         20
@@ -100,10 +107,15 @@
         28,
         29,
         30
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "poste_police": {
       "label": "Poste de police",
+      "shortLabel": "Police",
+      "emoji": "🔵",
       "buildingTypes": [
         6,
         19
@@ -117,19 +129,29 @@
         81,
         141,
         142
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "helismur": {
       "label": "Station HéliSMUR",
+      "shortLabel": "HéliSMUR",
+      "emoji": "🚁",
       "buildingTypes": [
         5
       ],
       "vehicles": [
         9
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "crs": {
       "label": "Compagnie de CRS",
+      "shortLabel": "CRS",
+      "emoji": "🛡️",
       "buildingTypes": [
         11
       ],
@@ -145,28 +167,43 @@
         47,
         86,
         87
-      ]
+      ],
+      "noLevel": true,
+      "limits": null,
+      "cellExtension": null
     },
     "fagn": {
       "label": "FAGN",
+      "shortLabel": "FAGN",
+      "emoji": "🚁",
       "buildingTypes": [
         13
       ],
       "vehicles": [
         18
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "gendarmerie_maritime": {
       "label": "Gendarmerie Maritime",
+      "shortLabel": "Gendarmerie Maritime",
+      "emoji": "⚓",
       "buildingTypes": [
         23
       ],
       "vehicles": [
         49
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "station_sauvetage": {
       "label": "Station de Sauvetage",
+      "shortLabel": "Sauvetage",
+      "emoji": "🌊",
       "buildingTypes": [
         24
       ],
@@ -174,10 +211,15 @@
         46,
         47,
         48
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "heliport_secu_civile": {
       "label": "Héliport Sécu Civile",
+      "shortLabel": "Héliport SC",
+      "emoji": "🚁",
       "buildingTypes": [
         26
       ],
@@ -186,10 +228,38 @@
         58,
         59,
         60
-      ]
+      ],
+      "noLevel": true,
+      "limits": [
+        {
+          "ids": [
+            58,
+            59
+          ],
+          "max": 5,
+          "label": "Pélican + Dash Milan"
+        },
+        {
+          "ids": [
+            60
+          ],
+          "max": 5,
+          "label": "HBE"
+        },
+        {
+          "ids": [
+            50
+          ],
+          "max": 5,
+          "label": "Dragon"
+        }
+      ],
+      "cellExtension": null
     },
     "riisc": {
       "label": "R.I.I.S.C.",
+      "shortLabel": "RIISC",
+      "emoji": "🟡",
       "buildingTypes": [
         27
       ],
@@ -216,10 +286,15 @@
         96,
         97,
         132
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": "Emplacement de cellule supplémentaire"
     },
     "gign": {
       "label": "GIGN",
+      "shortLabel": "GIGN",
+      "emoji": "🎯",
       "buildingTypes": [
         28
       ],
@@ -227,19 +302,29 @@
         74,
         75,
         76
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "gih": {
       "label": "GIH",
+      "shortLabel": "GIH",
+      "emoji": "🚁",
       "buildingTypes": [
         29
       ],
       "vehicles": [
         77
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "pghm": {
       "label": "PGHM",
+      "shortLabel": "PGHM",
+      "emoji": "⛰️",
       "buildingTypes": [
         30
       ],
@@ -248,10 +333,15 @@
         86,
         87,
         88
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     },
     "dag": {
       "label": "DAG (PGHM)",
+      "shortLabel": "DAG",
+      "emoji": "🚁",
       "buildingTypes": [
         31
       ],
@@ -259,10 +349,15 @@
         82,
         84,
         85
-      ]
+      ],
+      "noLevel": true,
+      "limits": null,
+      "cellExtension": null
     },
     "police_municipale": {
       "label": "Police Municipale",
+      "shortLabel": "Police Municipale",
+      "emoji": "🏛️",
       "buildingTypes": [
         32
       ],
@@ -273,7 +368,10 @@
         138,
         139,
         140
-      ]
+      ],
+      "noLevel": false,
+      "limits": null,
+      "cellExtension": null
     }
   }
 }

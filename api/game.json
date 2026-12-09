@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Données générales du jeu : vitesses de génération des missions, grades du joueur, catégories de missions"
+  },
+  "data": {
+    "missionSpeeds": {
+      "0": {
+        "slider": 4,
+        "label": "Réaliste",
+        "interval": "3 min",
+        "fast": false
+      },
+      "1": {
+        "slider": 6,
+        "label": "Normale",
+        "interval": "1 min",
+        "fast": false
+      },
+      "2": {
+        "slider": 7,
+        "label": "Rapide",
+        "interval": "30 sec",
+        "fast": true
+      },
+      "3": {
+        "slider": 8,
+        "label": "Turbo",
+        "interval": "20 sec",
+        "fast": true
+      },
+      "4": {
+        "slider": 3,
+        "label": "Lent",
+        "interval": "5 min",
+        "fast": false
+      },
+      "5": {
+        "slider": 1,
+        "label": "Très lent",
+        "interval": "10 min",
+        "fast": false
+      },
+      "6": {
+        "slider": 0,
+        "label": "Pause",
+        "interval": "—",
+        "fast": false
+      },
+      "7": {
+        "slider": 5,
+        "label": "Semi-réaliste",
+        "interval": "2 min",
+        "fast": false
+      },
+      "8": {
+        "slider": 2,
+        "label": "Plus lent",
+        "interval": "7 min",
+        "fast": false
+      }
+    },
+    "playerRanks": [
+      {
+        "title": "Auxiliaire",
+        "credits": 0
+      },
+      {
+        "title": "Sapeur",
+        "credits": 200
+      },
+      {
+        "title": "Caporal",
+        "credits": 10000
+      },
+      {
+        "title": "Caporal-chef",
+        "credits": 100000
+      },
+      {
+        "title": "Sergent",
+        "credits": 1000000
+      },
+      {
+        "title": "Sergent-chef",
+        "credits": 5000000
+      },
+      {
+        "title": "Adjudant",
+        "credits": 20000000
+      },
+      {
+        "title": "Adjudant-chef",
+        "credits": 50000000
+      },
+      {
+        "title": "Lieutenant",
+        "credits": 1000000000
+      },
+      {
+        "title": "Capitaine",
+        "credits": 2000000000
+      },
+      {
+        "title": "Commandant",
+        "credits": 5000000000
+      },
+      {
+        "title": "Lieutenant Colonel",
+        "credits": 10000000000
+      },
+      {
+        "title": "Colonel",
+        "credits": 20000000000
+      },
+      {
+        "title": "Contrôleur General",
+        "credits": 50000000000
+      }
+    ],
+    "missionCategories": {
+      "fire": "🔥 Incendie",
+      "fire_support_specialization": "🔥 Incendie (spécialisation)",
+      "ambulance": "🚑 Médical",
+      "police": "👮 Police",
+      "riot_police": "🛡️ CRS",
+      "swat": "🎯 GIGN/RAID/BRI",
+      "criminal_investigation": "🔍 Enquête criminelle",
+      "airport": "✈️ Aéroport",
+      "water_rescue": "🌊 Sauvetage aquatique",
+      "water_rescue_2": "🌊 Sauvetage aquatique 2",
+      "water_rescue_specialization": "🌊 Sauvetage aquatique (spéc.)",
+      "coastal_rescue": "⛵ Sauvetage côtier",
+      "coastal_rescue_ocean": "⛵ Sauvetage côtier (large)",
+      "railway_fire": "🚂 Ferroviaire",
+      "railway_fire_specialization": "🚂 Ferroviaire (spéc.)",
+      "mountain": "🏔️ PGHM",
+      "forestry": "🌲 Forestier",
+      "bomb_disposal": "💣 Déminage",
+      "decontamination": "☢️ Décontamination",
+      "disaster_response": "🚨 Catastrophe",
+      "water_damage_and_flood": "💧 Inondation"
+    }
+  }
+}

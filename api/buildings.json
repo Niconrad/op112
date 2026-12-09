@@ -1,205 +1,447 @@
 {
   "meta": {
-    "version": 1,
+    "version": 2,
     "generated": "2026-12-09",
-    "description": "Types de bâtiments Opérateur112 : nom, groupe d'extensions, groupe de véhicules, école de formation"
+    "description": "Types de bâtiments Opérateur112 : nom, groupe d'extensions, groupe de véhicules, école de formation, regroupements d'affichage, petit bâtiment (niveau max), type équivalent, sans niveau, véhicules de départ"
   },
   "data": {
     "0": {
       "caption": "Centre de secours",
       "extensionGroup": "centre_secours",
       "vehicleGroup": "centre_secours",
+      "hasVehicles": true,
       "trainsAt": 1,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Pompiers",
+      "staffGroup": "🔴 Pompiers",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": [
+        0,
+        1,
+        12,
+        32,
+        33,
+        34
+      ]
     },
     "1": {
       "caption": "École des pompiers",
       "extensionGroup": "ecole_pompiers",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Écoles",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "2": {
       "caption": "Poste Ambulancier",
       "extensionGroup": null,
       "vehicleGroup": "poste_ambulancier",
+      "hasVehicles": true,
       "trainsAt": 3,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Secours",
+      "staffGroup": "🟢 Santé",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "3": {
       "caption": "École Ambulancière",
       "extensionGroup": "ecole_ambulanciere",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Écoles",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "4": {
       "caption": "Hôpital",
       "extensionGroup": "hopital",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Secours",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "5": {
       "caption": "Station HéliSMUR",
       "extensionGroup": null,
       "vehicleGroup": "helismur",
+      "hasVehicles": true,
       "trainsAt": 3,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Secours",
+      "staffGroup": "🟢 Santé",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "6": {
       "caption": "Poste de police",
       "extensionGroup": "poste_police",
       "vehicleGroup": "poste_police",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "7": {
       "caption": "CTA",
       "extensionGroup": null,
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Autres",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "8": {
       "caption": "École de police",
       "extensionGroup": "ecole_police",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Écoles",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "11": {
       "caption": "Compagnie de CRS",
       "extensionGroup": "crs",
       "vehicleGroup": "crs",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "13": {
       "caption": "FAGN Gendarmerie",
       "extensionGroup": null,
       "vehicleGroup": "fagn",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "14": {
       "caption": "Centre de regroupement — CRM",
       "extensionGroup": null,
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Autres",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "16": {
       "caption": "Prison",
       "extensionGroup": "prison",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Autres",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "18": {
       "caption": "Centre de Première Intervention",
       "extensionGroup": "centre_secours",
       "vehicleGroup": "centre_secours",
+      "hasVehicles": true,
       "trainsAt": 1,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Pompiers",
+      "staffGroup": "🔴 Pompiers",
+      "small": true,
+      "maxLevel": 6,
+      "master": 0,
+      "noLevel": false,
+      "startVehicles": [
+        0,
+        1,
+        12,
+        32,
+        33,
+        34
+      ]
     },
     "19": {
       "caption": "Poste de police (petit)",
       "extensionGroup": "poste_police",
       "vehicleGroup": "poste_police",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": true,
+      "maxLevel": 6,
+      "master": 6,
+      "noLevel": false,
+      "startVehicles": null
     },
     "20": {
       "caption": "Poste Ambulancier (petit)",
       "extensionGroup": null,
       "vehicleGroup": "poste_ambulancier",
+      "hasVehicles": true,
       "trainsAt": 3,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Secours",
+      "staffGroup": "🟢 Santé",
+      "small": true,
+      "maxLevel": 6,
+      "master": 2,
+      "noLevel": false,
+      "startVehicles": null
     },
     "21": {
       "caption": "Complexe",
       "extensionGroup": null,
       "vehicleGroup": null,
+      "hasVehicles": true,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Autres",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "22": {
       "caption": "Complexe (petit)",
       "extensionGroup": null,
       "vehicleGroup": null,
+      "hasVehicles": true,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Autres",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "23": {
       "caption": "Cie Gendarmerie Maritime",
       "extensionGroup": null,
       "vehicleGroup": "gendarmerie_maritime",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🟠 Maritime",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "24": {
       "caption": "Station de Sauvetage",
       "extensionGroup": null,
       "vehicleGroup": "station_sauvetage",
+      "hasVehicles": true,
       "trainsAt": 25,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Sauvetage",
+      "staffGroup": "🟡 Sécurité Civile",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "25": {
       "caption": "École de Sauvetage RIISC",
       "extensionGroup": "ecole_sauvetage",
       "vehicleGroup": null,
+      "hasVehicles": false,
       "trainsAt": null,
-      "manualActivation": false
+      "manualActivation": false,
+      "category": "Écoles",
+      "staffGroup": null,
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "26": {
       "caption": "Héliport Sécurité Civile",
       "extensionGroup": "heliport_sc",
       "vehicleGroup": "heliport_secu_civile",
+      "hasVehicles": true,
       "trainsAt": 25,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Sauvetage",
+      "staffGroup": "🟡 Sécurité Civile",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "27": {
       "caption": "R.I.I.S.C.",
       "extensionGroup": "riisc",
       "vehicleGroup": "riisc",
+      "hasVehicles": true,
       "trainsAt": 25,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Sauvetage",
+      "staffGroup": "🟡 Sécurité Civile",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "28": {
       "caption": "GIGN",
       "extensionGroup": "gign",
       "vehicleGroup": "gign",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "29": {
       "caption": "GIH",
       "extensionGroup": null,
       "vehicleGroup": "gih",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "30": {
       "caption": "PGHM Secours en montagne",
       "extensionGroup": "pghm",
       "vehicleGroup": "pghm",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": null
     },
     "31": {
       "caption": "Héliport DAG secours montagne",
       "extensionGroup": "dag",
       "vehicleGroup": "dag",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": true,
+      "startVehicles": null
     },
     "32": {
       "caption": "Police Municipale",
       "extensionGroup": "police_municipale",
       "vehicleGroup": "police_municipale",
+      "hasVehicles": true,
       "trainsAt": 8,
-      "manualActivation": true
+      "manualActivation": true,
+      "category": "Police",
+      "staffGroup": "🔵 Police",
+      "small": false,
+      "maxLevel": null,
+      "master": null,
+      "noLevel": false,
+      "startVehicles": [
+        135,
+        139,
+        137
+      ]
     }
   }
 }

@@ -1,0 +1,1005 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Emplacements réels : types de lieux (fichier des emplacements et OpenStreetMap), correspondance avec les bâtiments du jeu, départements"
+  },
+  "data": {
+    "githubTypes": [
+      {
+        "tag": "pompiers",
+        "name": "Pompiers (casernes/CPI)",
+        "emoji": "🚒"
+      },
+      {
+        "tag": "gendarmerie",
+        "name": "Gendarmeries",
+        "emoji": "🛡️"
+      },
+      {
+        "tag": "hopital",
+        "name": "Hôpitaux",
+        "emoji": "🏥"
+      },
+      {
+        "tag": "police",
+        "name": "Police nationale",
+        "emoji": "🚔"
+      },
+      {
+        "tag": "prefecture",
+        "name": "Préfectures",
+        "emoji": "🏛️"
+      },
+      {
+        "tag": "securite_civile",
+        "name": "Sécurité civile",
+        "emoji": "🟡"
+      },
+      {
+        "tag": "crs",
+        "name": "CRS",
+        "emoji": "🚨"
+      },
+      {
+        "tag": "police_municipale",
+        "name": "Police municipale",
+        "emoji": "👮"
+      }
+    ],
+    "poiTypes": [
+      {
+        "osm_tags": [
+          [
+            "amenity",
+            "fire_station"
+          ],
+          [
+            "emergency",
+            "fire_station"
+          ]
+        ],
+        "tag": "fire_station",
+        "name": "Casernes de pompiers",
+        "emoji": "🚒"
+      },
+      {
+        "osm_tags": [
+          [
+            "amenity",
+            "police"
+          ]
+        ],
+        "tag": "police",
+        "name": "Commissariats de police",
+        "emoji": "🚔"
+      },
+      {
+        "osm_tags": [
+          [
+            "emergency",
+            "ambulance_station"
+          ],
+          [
+            "amenity",
+            "ambulance_station"
+          ]
+        ],
+        "tag": "ambulance_station",
+        "name": "Stations d'ambulance",
+        "emoji": "🚑"
+      },
+      {
+        "osm_tags": [
+          [
+            "amenity",
+            "hospital"
+          ],
+          [
+            "amenity",
+            "clinic"
+          ]
+        ],
+        "tag": "hospital",
+        "name": "Hôpitaux",
+        "emoji": "🏥"
+      },
+      {
+        "osm_tags": [
+          [
+            "amenity",
+            "prison"
+          ]
+        ],
+        "tag": "prison",
+        "name": "Prisons",
+        "emoji": "🏢"
+      },
+      {
+        "osm_tags": [
+          [
+            "emergency",
+            "lifeguard"
+          ],
+          [
+            "emergency",
+            "water_rescue"
+          ]
+        ],
+        "tag": "lifeguard",
+        "name": "Postes de secours nautique",
+        "emoji": "🏊"
+      },
+      {
+        "osm_tags": [
+          [
+            "emergency",
+            "mountain_rescue"
+          ]
+        ],
+        "tag": "mountain_rescue",
+        "name": "Secours en montagne",
+        "emoji": "⛰️"
+      },
+      {
+        "osm_tags": [
+          [
+            "amenity",
+            "doctors"
+          ]
+        ],
+        "tag": "doctors",
+        "name": "Médecins / Cliniques",
+        "emoji": "👨‍⚕️"
+      }
+    ],
+    "buildingTypesByPlace": {
+      "Casernes de pompiers": [
+        {
+          "id": 0,
+          "name": "Caserne de pompiers",
+          "small": false
+        },
+        {
+          "id": 18,
+          "name": "Petite caserne de pompiers",
+          "small": true
+        }
+      ],
+      "Commissariats de police": [
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        },
+        {
+          "id": 19,
+          "name": "Petit commissariat de police",
+          "small": true
+        },
+        {
+          "id": 32,
+          "name": "Police Municipale",
+          "small": false
+        }
+      ],
+      "Stations d'ambulance": [
+        {
+          "id": 2,
+          "name": "Station d'ambulance",
+          "small": false
+        },
+        {
+          "id": 20,
+          "name": "Petite station d'ambulance",
+          "small": true
+        }
+      ],
+      "Hôpitaux": [
+        {
+          "id": 4,
+          "name": "Hôpital",
+          "small": false
+        }
+      ],
+      "Prisons": [
+        {
+          "id": 16,
+          "name": "Cellule de garde à vue",
+          "small": false
+        }
+      ],
+      "Postes de secours nautique": [
+        {
+          "id": 23,
+          "name": "Poste de secours nautique",
+          "small": false
+        }
+      ],
+      "Secours en montagne": [
+        {
+          "id": 33,
+          "name": "Secours en montagne",
+          "small": false
+        }
+      ],
+      "Médecins / Cliniques": [
+        {
+          "id": 32,
+          "name": "Cabinet médical",
+          "small": false
+        }
+      ],
+      "Pompiers (casernes/CPI)": [
+        {
+          "id": 0,
+          "name": "Caserne de pompiers",
+          "small": false
+        },
+        {
+          "id": 18,
+          "name": "Petite caserne de pompiers",
+          "small": true
+        }
+      ],
+      "Gendarmeries": [
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        },
+        {
+          "id": 19,
+          "name": "Petit commissariat de police",
+          "small": true
+        },
+        {
+          "id": 32,
+          "name": "Police Municipale",
+          "small": false
+        }
+      ],
+      "Police nationale": [
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        },
+        {
+          "id": 19,
+          "name": "Petit commissariat de police",
+          "small": true
+        },
+        {
+          "id": 32,
+          "name": "Police Municipale",
+          "small": false
+        }
+      ],
+      "CRS": [
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        },
+        {
+          "id": 19,
+          "name": "Petit commissariat de police",
+          "small": true
+        },
+        {
+          "id": 32,
+          "name": "Police Municipale",
+          "small": false
+        }
+      ],
+      "Police municipale": [
+        {
+          "id": 32,
+          "name": "Police Municipale",
+          "small": false
+        },
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        },
+        {
+          "id": 19,
+          "name": "Petit commissariat de police",
+          "small": true
+        }
+      ],
+      "Préfectures": [
+        {
+          "id": 6,
+          "name": "Commissariat de police",
+          "small": false
+        }
+      ],
+      "Sécurité civile": [
+        {
+          "id": 0,
+          "name": "Caserne de pompiers",
+          "small": false
+        }
+      ]
+    },
+    "departments": [
+      {
+        "code": "01",
+        "name": "01 – Ain",
+        "country": "FR"
+      },
+      {
+        "code": "02",
+        "name": "02 – Aisne",
+        "country": "FR"
+      },
+      {
+        "code": "03",
+        "name": "03 – Allier",
+        "country": "FR"
+      },
+      {
+        "code": "04",
+        "name": "04 – Alpes-de-Haute-Provence",
+        "country": "FR"
+      },
+      {
+        "code": "05",
+        "name": "05 – Hautes-Alpes",
+        "country": "FR"
+      },
+      {
+        "code": "06",
+        "name": "06 – Alpes-Maritimes",
+        "country": "FR"
+      },
+      {
+        "code": "07",
+        "name": "07 – Ardèche",
+        "country": "FR"
+      },
+      {
+        "code": "08",
+        "name": "08 – Ardennes",
+        "country": "FR"
+      },
+      {
+        "code": "09",
+        "name": "09 – Ariège",
+        "country": "FR"
+      },
+      {
+        "code": "10",
+        "name": "10 – Aube",
+        "country": "FR"
+      },
+      {
+        "code": "11",
+        "name": "11 – Aude",
+        "country": "FR"
+      },
+      {
+        "code": "12",
+        "name": "12 – Aveyron",
+        "country": "FR"
+      },
+      {
+        "code": "13",
+        "name": "13 – Bouches-du-Rhône",
+        "country": "FR"
+      },
+      {
+        "code": "14",
+        "name": "14 – Calvados",
+        "country": "FR"
+      },
+      {
+        "code": "15",
+        "name": "15 – Cantal",
+        "country": "FR"
+      },
+      {
+        "code": "16",
+        "name": "16 – Charente",
+        "country": "FR"
+      },
+      {
+        "code": "17",
+        "name": "17 – Charente-Maritime",
+        "country": "FR"
+      },
+      {
+        "code": "18",
+        "name": "18 – Cher",
+        "country": "FR"
+      },
+      {
+        "code": "19",
+        "name": "19 – Corrèze",
+        "country": "FR"
+      },
+      {
+        "code": "2A",
+        "name": "2A – Corse-du-Sud",
+        "country": "FR"
+      },
+      {
+        "code": "2B",
+        "name": "2B – Haute-Corse",
+        "country": "FR"
+      },
+      {
+        "code": "21",
+        "name": "21 – Côte-d'Or",
+        "country": "FR"
+      },
+      {
+        "code": "22",
+        "name": "22 – Côtes-d'Armor",
+        "country": "FR"
+      },
+      {
+        "code": "23",
+        "name": "23 – Creuse",
+        "country": "FR"
+      },
+      {
+        "code": "24",
+        "name": "24 – Dordogne",
+        "country": "FR"
+      },
+      {
+        "code": "25",
+        "name": "25 – Doubs",
+        "country": "FR"
+      },
+      {
+        "code": "26",
+        "name": "26 – Drôme",
+        "country": "FR"
+      },
+      {
+        "code": "27",
+        "name": "27 – Eure",
+        "country": "FR"
+      },
+      {
+        "code": "28",
+        "name": "28 – Eure-et-Loir",
+        "country": "FR"
+      },
+      {
+        "code": "29",
+        "name": "29 – Finistère",
+        "country": "FR"
+      },
+      {
+        "code": "30",
+        "name": "30 – Gard",
+        "country": "FR"
+      },
+      {
+        "code": "31",
+        "name": "31 – Haute-Garonne",
+        "country": "FR"
+      },
+      {
+        "code": "32",
+        "name": "32 – Gers",
+        "country": "FR"
+      },
+      {
+        "code": "33",
+        "name": "33 – Gironde",
+        "country": "FR"
+      },
+      {
+        "code": "34",
+        "name": "34 – Hérault",
+        "country": "FR"
+      },
+      {
+        "code": "35",
+        "name": "35 – Ille-et-Vilaine",
+        "country": "FR"
+      },
+      {
+        "code": "36",
+        "name": "36 – Indre",
+        "country": "FR"
+      },
+      {
+        "code": "37",
+        "name": "37 – Indre-et-Loire",
+        "country": "FR"
+      },
+      {
+        "code": "38",
+        "name": "38 – Isère",
+        "country": "FR"
+      },
+      {
+        "code": "39",
+        "name": "39 – Jura",
+        "country": "FR"
+      },
+      {
+        "code": "40",
+        "name": "40 – Landes",
+        "country": "FR"
+      },
+      {
+        "code": "41",
+        "name": "41 – Loir-et-Cher",
+        "country": "FR"
+      },
+      {
+        "code": "42",
+        "name": "42 – Loire",
+        "country": "FR"
+      },
+      {
+        "code": "43",
+        "name": "43 – Haute-Loire",
+        "country": "FR"
+      },
+      {
+        "code": "44",
+        "name": "44 – Loire-Atlantique",
+        "country": "FR"
+      },
+      {
+        "code": "45",
+        "name": "45 – Loiret",
+        "country": "FR"
+      },
+      {
+        "code": "46",
+        "name": "46 – Lot",
+        "country": "FR"
+      },
+      {
+        "code": "47",
+        "name": "47 – Lot-et-Garonne",
+        "country": "FR"
+      },
+      {
+        "code": "48",
+        "name": "48 – Lozère",
+        "country": "FR"
+      },
+      {
+        "code": "49",
+        "name": "49 – Maine-et-Loire",
+        "country": "FR"
+      },
+      {
+        "code": "50",
+        "name": "50 – Manche",
+        "country": "FR"
+      },
+      {
+        "code": "51",
+        "name": "51 – Marne",
+        "country": "FR"
+      },
+      {
+        "code": "52",
+        "name": "52 – Haute-Marne",
+        "country": "FR"
+      },
+      {
+        "code": "53",
+        "name": "53 – Mayenne",
+        "country": "FR"
+      },
+      {
+        "code": "54",
+        "name": "54 – Meurthe-et-Moselle",
+        "country": "FR"
+      },
+      {
+        "code": "55",
+        "name": "55 – Meuse",
+        "country": "FR"
+      },
+      {
+        "code": "56",
+        "name": "56 – Morbihan",
+        "country": "FR"
+      },
+      {
+        "code": "57",
+        "name": "57 – Moselle",
+        "country": "FR"
+      },
+      {
+        "code": "58",
+        "name": "58 – Nièvre",
+        "country": "FR"
+      },
+      {
+        "code": "59",
+        "name": "59 – Nord",
+        "country": "FR"
+      },
+      {
+        "code": "60",
+        "name": "60 – Oise",
+        "country": "FR"
+      },
+      {
+        "code": "61",
+        "name": "61 – Orne",
+        "country": "FR"
+      },
+      {
+        "code": "62",
+        "name": "62 – Pas-de-Calais",
+        "country": "FR"
+      },
+      {
+        "code": "63",
+        "name": "63 – Puy-de-Dôme",
+        "country": "FR"
+      },
+      {
+        "code": "64",
+        "name": "64 – Pyrénées-Atlantiques",
+        "country": "FR"
+      },
+      {
+        "code": "65",
+        "name": "65 – Hautes-Pyrénées",
+        "country": "FR"
+      },
+      {
+        "code": "66",
+        "name": "66 – Pyrénées-Orientales",
+        "country": "FR"
+      },
+      {
+        "code": "67",
+        "name": "67 – Bas-Rhin",
+        "country": "FR"
+      },
+      {
+        "code": "68",
+        "name": "68 – Haut-Rhin",
+        "country": "FR"
+      },
+      {
+        "code": "69",
+        "name": "69 – Rhône",
+        "country": "FR"
+      },
+      {
+        "code": "70",
+        "name": "70 – Haute-Saône",
+        "country": "FR"
+      },
+      {
+        "code": "71",
+        "name": "71 – Saône-et-Loire",
+        "country": "FR"
+      },
+      {
+        "code": "72",
+        "name": "72 – Sarthe",
+        "country": "FR"
+      },
+      {
+        "code": "73",
+        "name": "73 – Savoie",
+        "country": "FR"
+      },
+      {
+        "code": "74",
+        "name": "74 – Haute-Savoie",
+        "country": "FR"
+      },
+      {
+        "code": "75",
+        "name": "75 – Paris",
+        "country": "FR"
+      },
+      {
+        "code": "76",
+        "name": "76 – Seine-Maritime",
+        "country": "FR"
+      },
+      {
+        "code": "77",
+        "name": "77 – Seine-et-Marne",
+        "country": "FR"
+      },
+      {
+        "code": "78",
+        "name": "78 – Yvelines",
+        "country": "FR"
+      },
+      {
+        "code": "79",
+        "name": "79 – Deux-Sèvres",
+        "country": "FR"
+      },
+      {
+        "code": "80",
+        "name": "80 – Somme",
+        "country": "FR"
+      },
+      {
+        "code": "81",
+        "name": "81 – Tarn",
+        "country": "FR"
+      },
+      {
+        "code": "82",
+        "name": "82 – Tarn-et-Garonne",
+        "country": "FR"
+      },
+      {
+        "code": "83",
+        "name": "83 – Var",
+        "country": "FR"
+      },
+      {
+        "code": "84",
+        "name": "84 – Vaucluse",
+        "country": "FR"
+      },
+      {
+        "code": "85",
+        "name": "85 – Vendée",
+        "country": "FR"
+      },
+      {
+        "code": "86",
+        "name": "86 – Vienne",
+        "country": "FR"
+      },
+      {
+        "code": "87",
+        "name": "87 – Haute-Vienne",
+        "country": "FR"
+      },
+      {
+        "code": "88",
+        "name": "88 – Vosges",
+        "country": "FR"
+      },
+      {
+        "code": "89",
+        "name": "89 – Yonne",
+        "country": "FR"
+      },
+      {
+        "code": "90",
+        "name": "90 – Territoire de Belfort",
+        "country": "FR"
+      },
+      {
+        "code": "91",
+        "name": "91 – Essonne",
+        "country": "FR"
+      },
+      {
+        "code": "92",
+        "name": "92 – Hauts-de-Seine",
+        "country": "FR"
+      },
+      {
+        "code": "93",
+        "name": "93 – Seine-Saint-Denis",
+        "country": "FR"
+      },
+      {
+        "code": "94",
+        "name": "94 – Val-de-Marne",
+        "country": "FR"
+      },
+      {
+        "code": "95",
+        "name": "95 – Val-d'Oise",
+        "country": "FR"
+      },
+      {
+        "code": "971",
+        "name": "971 – Guadeloupe",
+        "country": "FR"
+      },
+      {
+        "code": "972",
+        "name": "972 – Martinique",
+        "country": "FR"
+      },
+      {
+        "code": "973",
+        "name": "973 – Guyane",
+        "country": "FR"
+      },
+      {
+        "code": "974",
+        "name": "974 – La Réunion",
+        "country": "FR"
+      },
+      {
+        "code": "976",
+        "name": "976 – Mayotte",
+        "country": "FR"
+      },
+      {
+        "code": "BE-VAN",
+        "name": "Anvers (Antwerpen)",
+        "country": "BE"
+      },
+      {
+        "code": "BE-BRU",
+        "name": "Bruxelles-Capitale",
+        "country": "BE"
+      },
+      {
+        "code": "BE-WHT",
+        "name": "Hainaut",
+        "country": "BE"
+      },
+      {
+        "code": "BE-WLG",
+        "name": "Liège",
+        "country": "BE"
+      },
+      {
+        "code": "BE-VLI",
+        "name": "Limbourg (Limburg)",
+        "country": "BE"
+      },
+      {
+        "code": "BE-WLX",
+        "name": "Luxembourg",
+        "country": "BE"
+      },
+      {
+        "code": "BE-WNA",
+        "name": "Namur",
+        "country": "BE"
+      },
+      {
+        "code": "BE-VOV",
+        "name": "Flandre-Orientale (Oost-Vlaanderen)",
+        "country": "BE"
+      },
+      {
+        "code": "BE-VBR",
+        "name": "Brabant flamand (Vlaams-Brabant)",
+        "country": "BE"
+      },
+      {
+        "code": "BE-WBR",
+        "name": "Brabant wallon",
+        "country": "BE"
+      },
+      {
+        "code": "BE-VWV",
+        "name": "Flandre-Occidentale (West-Vlaanderen)",
+        "country": "BE"
+      }
+    ],
+    "departmentOverpassNames": {
+      "10": "Aube",
+      "11": "Aude",
+      "12": "Aveyron",
+      "13": "Bouches-du-Rhône",
+      "14": "Calvados",
+      "15": "Cantal",
+      "16": "Charente",
+      "17": "Charente-Maritime",
+      "18": "Cher",
+      "19": "Corrèze",
+      "21": "Côte-d'Or",
+      "22": "Côtes-d'Armor",
+      "23": "Creuse",
+      "24": "Dordogne",
+      "25": "Doubs",
+      "26": "Drôme",
+      "27": "Eure",
+      "28": "Eure-et-Loir",
+      "29": "Finistère",
+      "30": "Gard",
+      "31": "Haute-Garonne",
+      "32": "Gers",
+      "33": "Gironde",
+      "34": "Hérault",
+      "35": "Ille-et-Vilaine",
+      "36": "Indre",
+      "37": "Indre-et-Loire",
+      "38": "Isère",
+      "39": "Jura",
+      "40": "Landes",
+      "41": "Loir-et-Cher",
+      "42": "Loire",
+      "43": "Haute-Loire",
+      "44": "Loire-Atlantique",
+      "45": "Loiret",
+      "46": "Lot",
+      "47": "Lot-et-Garonne",
+      "48": "Lozère",
+      "49": "Maine-et-Loire",
+      "50": "Manche",
+      "51": "Marne",
+      "52": "Haute-Marne",
+      "53": "Mayenne",
+      "54": "Meurthe-et-Moselle",
+      "55": "Meuse",
+      "56": "Morbihan",
+      "57": "Moselle",
+      "58": "Nièvre",
+      "59": "Nord",
+      "60": "Oise",
+      "61": "Orne",
+      "62": "Pas-de-Calais",
+      "63": "Puy-de-Dôme",
+      "64": "Pyrénées-Atlantiques",
+      "65": "Hautes-Pyrénées",
+      "66": "Pyrénées-Orientales",
+      "67": "Bas-Rhin",
+      "68": "Haut-Rhin",
+      "69": "Rhône",
+      "70": "Haute-Saône",
+      "71": "Saône-et-Loire",
+      "72": "Sarthe",
+      "73": "Savoie",
+      "74": "Haute-Savoie",
+      "75": "Paris",
+      "76": "Seine-Maritime",
+      "77": "Seine-et-Marne",
+      "78": "Yvelines",
+      "79": "Deux-Sèvres",
+      "80": "Somme",
+      "81": "Tarn",
+      "82": "Tarn-et-Garonne",
+      "83": "Var",
+      "84": "Vaucluse",
+      "85": "Vendée",
+      "86": "Vienne",
+      "87": "Haute-Vienne",
+      "88": "Vosges",
+      "89": "Yonne",
+      "90": "Territoire de Belfort",
+      "91": "Essonne",
+      "92": "Hauts-de-Seine",
+      "93": "Seine-Saint-Denis",
+      "94": "Val-de-Marne",
+      "95": "Val-d'Oise",
+      "971": "Guadeloupe",
+      "972": "Martinique",
+      "973": "Guyane",
+      "974": "La Réunion",
+      "976": "Mayotte",
+      "01": "Ain",
+      "02": "Aisne",
+      "03": "Allier",
+      "04": "Alpes-de-Haute-Provence",
+      "05": "Hautes-Alpes",
+      "06": "Alpes-Maritimes",
+      "07": "Ardèche",
+      "08": "Ardennes",
+      "09": "Ariège",
+      "2A": "Corse-du-Sud",
+      "2B": "Haute-Corse",
+      "BE-VAN": "Antwerpen",
+      "BE-BRU": "Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest",
+      "BE-WHT": "Hainaut",
+      "BE-WLG": "Liège",
+      "BE-VLI": "Limburg",
+      "BE-WLX": "Luxembourg",
+      "BE-WNA": "Namur",
+      "BE-VOV": "Oost-Vlaanderen",
+      "BE-VBR": "Vlaams-Brabant",
+      "BE-WBR": "Brabant wallon",
+      "BE-VWV": "West-Vlaanderen"
+    }
+  }
+}

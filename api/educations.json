@@ -1,13 +1,16 @@
 {
   "meta": {
-    "version": 1,
+    "version": 2,
     "generated": "2026-12-09",
-    "description": "Formations par école (clé du jeu, index du formulaire, libellé) et libellés longs"
+    "description": "Formations par école (clé du jeu, index du formulaire, libellé), noms des écoles, libellés longs, autres noms des formations, places par salle, durées et coûts d'ouverture à l'alliance"
   },
   "data": {
     "schools": {
       "1": {
         "label": "🔴 Pompiers",
+        "name": "Pompiers",
+        "emoji": "🔴",
+        "title": "Écoles pompiers",
         "buildingType": 1,
         "educations": [
           {
@@ -79,6 +82,9 @@
       },
       "3": {
         "label": "🟢 Ambulancière",
+        "name": "Ambulancière",
+        "emoji": "🟢",
+        "title": "Écoles ambulancières",
         "buildingType": 3,
         "educations": [
           {
@@ -95,6 +101,9 @@
       },
       "8": {
         "label": "🔵 Police",
+        "name": "Police",
+        "emoji": "🔵",
+        "title": "Écoles police",
         "buildingType": 8,
         "educations": [
           {
@@ -196,6 +205,9 @@
       },
       "25": {
         "label": "🟡 RIISC",
+        "name": "RIISC",
+        "emoji": "🟡",
+        "title": "Écoles RIISC",
         "buildingType": 25,
         "educations": [
           {
@@ -305,6 +317,44 @@
       "rescue_dogs": "Formation équipe cynophile (3 jours)",
       "judicial_police_officer": "Agent de Police Judiciaire Adjoint (5 jours)",
       "police_horse": "Agent équestre – Galop 5 (5 jours)"
+    },
+    "aliases": {
+      "disaster_response": [
+        "USAR"
+      ]
+    },
+    "roomCapacity": 10,
+    "alliance": {
+      "durations": [
+        {
+          "seconds": 0,
+          "label": "Commencer immédiatement (non public)"
+        },
+        {
+          "seconds": 3600,
+          "label": "1 heure"
+        },
+        {
+          "seconds": 43200,
+          "label": "12 heures"
+        },
+        {
+          "seconds": 86400,
+          "label": "1 jour"
+        },
+        {
+          "seconds": 172800,
+          "label": "2 jours"
+        }
+      ],
+      "costs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500
+      ]
     }
   }
 }
