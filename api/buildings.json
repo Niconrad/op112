@@ -1,0 +1,205 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Types de bâtiments Opérateur112 : nom, groupe d'extensions, groupe de véhicules, école de formation"
+  },
+  "data": {
+    "0": {
+      "caption": "Centre de secours",
+      "extensionGroup": "centre_secours",
+      "vehicleGroup": "centre_secours",
+      "trainsAt": 1,
+      "manualActivation": true
+    },
+    "1": {
+      "caption": "École des pompiers",
+      "extensionGroup": "ecole_pompiers",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "2": {
+      "caption": "Poste Ambulancier",
+      "extensionGroup": null,
+      "vehicleGroup": "poste_ambulancier",
+      "trainsAt": 3,
+      "manualActivation": false
+    },
+    "3": {
+      "caption": "École Ambulancière",
+      "extensionGroup": "ecole_ambulanciere",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "4": {
+      "caption": "Hôpital",
+      "extensionGroup": "hopital",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "5": {
+      "caption": "Station HéliSMUR",
+      "extensionGroup": null,
+      "vehicleGroup": "helismur",
+      "trainsAt": 3,
+      "manualActivation": true
+    },
+    "6": {
+      "caption": "Poste de police",
+      "extensionGroup": "poste_police",
+      "vehicleGroup": "poste_police",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "7": {
+      "caption": "CTA",
+      "extensionGroup": null,
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "8": {
+      "caption": "École de police",
+      "extensionGroup": "ecole_police",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "11": {
+      "caption": "Compagnie de CRS",
+      "extensionGroup": "crs",
+      "vehicleGroup": "crs",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "13": {
+      "caption": "FAGN Gendarmerie",
+      "extensionGroup": null,
+      "vehicleGroup": "fagn",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "14": {
+      "caption": "Centre de regroupement — CRM",
+      "extensionGroup": null,
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "16": {
+      "caption": "Prison",
+      "extensionGroup": "prison",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": true
+    },
+    "18": {
+      "caption": "Centre de Première Intervention",
+      "extensionGroup": "centre_secours",
+      "vehicleGroup": "centre_secours",
+      "trainsAt": 1,
+      "manualActivation": true
+    },
+    "19": {
+      "caption": "Poste de police (petit)",
+      "extensionGroup": "poste_police",
+      "vehicleGroup": "poste_police",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "20": {
+      "caption": "Poste Ambulancier (petit)",
+      "extensionGroup": null,
+      "vehicleGroup": "poste_ambulancier",
+      "trainsAt": 3,
+      "manualActivation": false
+    },
+    "21": {
+      "caption": "Complexe",
+      "extensionGroup": null,
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "22": {
+      "caption": "Complexe (petit)",
+      "extensionGroup": null,
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "23": {
+      "caption": "Cie Gendarmerie Maritime",
+      "extensionGroup": null,
+      "vehicleGroup": "gendarmerie_maritime",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "24": {
+      "caption": "Station de Sauvetage",
+      "extensionGroup": null,
+      "vehicleGroup": "station_sauvetage",
+      "trainsAt": 25,
+      "manualActivation": true
+    },
+    "25": {
+      "caption": "École de Sauvetage RIISC",
+      "extensionGroup": "ecole_sauvetage",
+      "vehicleGroup": null,
+      "trainsAt": null,
+      "manualActivation": false
+    },
+    "26": {
+      "caption": "Héliport Sécurité Civile",
+      "extensionGroup": "heliport_sc",
+      "vehicleGroup": "heliport_secu_civile",
+      "trainsAt": 25,
+      "manualActivation": true
+    },
+    "27": {
+      "caption": "R.I.I.S.C.",
+      "extensionGroup": "riisc",
+      "vehicleGroup": "riisc",
+      "trainsAt": 25,
+      "manualActivation": true
+    },
+    "28": {
+      "caption": "GIGN",
+      "extensionGroup": "gign",
+      "vehicleGroup": "gign",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "29": {
+      "caption": "GIH",
+      "extensionGroup": null,
+      "vehicleGroup": "gih",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "30": {
+      "caption": "PGHM Secours en montagne",
+      "extensionGroup": "pghm",
+      "vehicleGroup": "pghm",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "31": {
+      "caption": "Héliport DAG secours montagne",
+      "extensionGroup": "dag",
+      "vehicleGroup": "dag",
+      "trainsAt": 8,
+      "manualActivation": true
+    },
+    "32": {
+      "caption": "Police Municipale",
+      "extensionGroup": "police_municipale",
+      "vehicleGroup": "police_municipale",
+      "trainsAt": 8,
+      "manualActivation": true
+    }
+  }
+}

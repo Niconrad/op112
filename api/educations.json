@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Formations par école (clé du jeu, index du formulaire, libellé) et libellés longs"
+  },
+  "data": {
+    "schools": {
+      "1": {
+        "label": "🔴 Pompiers",
+        "buildingType": 1,
+        "educations": [
+          {
+            "key": "gw_gefahrgut",
+            "idx": 0,
+            "label": "Risques chimiques (3j)"
+          },
+          {
+            "key": "elw2",
+            "idx": 1,
+            "label": "Commandement mobile (5j)"
+          },
+          {
+            "key": "arff",
+            "idx": 2,
+            "label": "SSLIA (5j)"
+          },
+          {
+            "key": "gw_wasserrettung",
+            "idx": 3,
+            "label": "SAV - Sauvetage Aquatique (3j)"
+          },
+          {
+            "key": "ocean_navigation",
+            "idx": 4,
+            "label": "Certificat sauvetage aquatique (5j)"
+          },
+          {
+            "key": "gw_hoehenrettung",
+            "idx": 5,
+            "label": "IMP (4j)"
+          },
+          {
+            "key": "gw_taucher",
+            "idx": 6,
+            "label": "PLG - Plongeur (5j)"
+          },
+          {
+            "key": "critical_care",
+            "idx": 7,
+            "label": "Médecin (5j)"
+          },
+          {
+            "key": "decontamination_radiology",
+            "idx": 8,
+            "label": "Risques radiologiques (4j)"
+          },
+          {
+            "key": "railway_fire",
+            "idx": 9,
+            "label": "Conducteur de train (5j)"
+          },
+          {
+            "key": "railway_electronics",
+            "idx": 10,
+            "label": "Télépilote robotique (4j)"
+          },
+          {
+            "key": "railway_exploration",
+            "idx": 11,
+            "label": "Exploration longue durée (4j)"
+          },
+          {
+            "key": "railway_mining",
+            "idx": 12,
+            "label": "Extraction milieux dangereux (4j)"
+          }
+        ]
+      },
+      "3": {
+        "label": "🟢 Ambulancière",
+        "buildingType": 3,
+        "educations": [
+          {
+            "key": "orgl",
+            "idx": 0,
+            "label": "DSM (7j)"
+          },
+          {
+            "key": "critical_care",
+            "idx": 1,
+            "label": "Médecin (5j)"
+          }
+        ]
+      },
+      "8": {
+        "label": "🔵 Police",
+        "buildingType": 8,
+        "educations": [
+          {
+            "key": "polizeihubschrauber",
+            "idx": 0,
+            "label": "Licence Pilote (7j)"
+          },
+          {
+            "key": "swat",
+            "idx": 1,
+            "label": "Intervention d'élite (3j)"
+          },
+          {
+            "key": "k9",
+            "idx": 2,
+            "label": "Maître chien (5j)"
+          },
+          {
+            "key": "police_motorcycle",
+            "idx": 3,
+            "label": "Formation Motocycliste (3j)"
+          },
+          {
+            "key": "riot_police_command",
+            "idx": 4,
+            "label": "Commandement Mobile (7j)"
+          },
+          {
+            "key": "police_wasserwerfer",
+            "idx": 5,
+            "label": "Lanceur d'eau (7j)"
+          },
+          {
+            "key": "riot_police_equipment",
+            "idx": 6,
+            "label": "Armurier (7j)"
+          },
+          {
+            "key": "swat_physician",
+            "idx": 7,
+            "label": "Médecin d'intervention (5j)"
+          },
+          {
+            "key": "swat_negotiation",
+            "idx": 8,
+            "label": "Négociateur (5j)"
+          },
+          {
+            "key": "police_monitoring",
+            "idx": 9,
+            "label": "Surveillance et intervention (5j)"
+          },
+          {
+            "key": "police_rapid_patrol",
+            "idx": 10,
+            "label": "Intervention rapide (5j)"
+          },
+          {
+            "key": "criminal_investigation",
+            "idx": 11,
+            "label": "Identification criminelle (5j)"
+          },
+          {
+            "key": "police_law",
+            "idx": 12,
+            "label": "OPJ (5j)"
+          },
+          {
+            "key": "mountain_rescue",
+            "idx": 13,
+            "label": "Sauvetage Montagne (3j)"
+          },
+          {
+            "key": "mountain_rescue_medic",
+            "idx": 14,
+            "label": "Médecine montagne (5j)"
+          },
+          {
+            "key": "mountain_rescue_drone",
+            "idx": 15,
+            "label": "Opérateur drone (5j)"
+          },
+          {
+            "key": "mountain_rescue_helicopter_trailer",
+            "idx": 16,
+            "label": "Opérateur remorque hélico (5j)"
+          },
+          {
+            "key": "judicial_police_officer",
+            "idx": 17,
+            "label": "Agent de Police Judiciaire Adjoint (5j)"
+          },
+          {
+            "key": "police_horse",
+            "idx": 18,
+            "label": "Agent équestre – Galop 5 (5j)"
+          }
+        ]
+      },
+      "25": {
+        "label": "🟡 RIISC",
+        "buildingType": 25,
+        "educations": [
+          {
+            "key": "intervention_pilot",
+            "idx": 0,
+            "label": "Pilote d'Intervention (5j)"
+          },
+          {
+            "key": "coastal_rescue",
+            "idx": 1,
+            "label": "BNSSA (5j)"
+          },
+          {
+            "key": "law_enforcement_marine",
+            "idx": 2,
+            "label": "Accréditation nautique (3j)"
+          },
+          {
+            "key": "ocean_navigation",
+            "idx": 3,
+            "label": "Certificat sauvetage aquatique (5j)"
+          },
+          {
+            "key": "airborne_firefighting",
+            "idx": 4,
+            "label": "Formation mécanicien (5j)"
+          },
+          {
+            "key": "disaster_response_command",
+            "idx": 5,
+            "label": "Commandant catastrophe (5j)"
+          },
+          {
+            "key": "decontamination_chemicals",
+            "idx": 6,
+            "label": "Risques chimiques RIISC (4j)"
+          },
+          {
+            "key": "decontamination_radiology",
+            "idx": 7,
+            "label": "Risques radiologiques (4j)"
+          },
+          {
+            "key": "fbi_bomb_tech",
+            "idx": 8,
+            "label": "Démineur (7j)"
+          },
+          {
+            "key": "bomb_drone",
+            "idx": 9,
+            "label": "Pilote à distance (4j)"
+          },
+          {
+            "key": "disaster_response",
+            "idx": 10,
+            "label": "Sauvetage et déblaiement (4j)"
+          },
+          {
+            "key": "rescue_dogs",
+            "idx": 11,
+            "label": "Équipe cynophile (3j)"
+          }
+        ]
+      }
+    },
+    "labels": {
+      "gw_gefahrgut": "Véhicules risques chimiques (3 jours)",
+      "elw2": "Commandement mobile (5 jours)",
+      "arff": "SSLIA (5 jours)",
+      "gw_wasserrettung": "SAV - Sauvetage Aquatique (3 jours)",
+      "ocean_navigation": "Certificat de surveillance et sauvetage aquatique (5 jours)",
+      "gw_hoehenrettung": "IMP - Intervention en Milieu Périlleux (4 jours)",
+      "gw_taucher": "PLG - Plongeur (5 jours)",
+      "critical_care": "Médecin (5 jours)",
+      "decontamination_radiology": "Formation risques radiologiques (4 jours)",
+      "railway_fire": "Conducteur de train (5 jours)",
+      "railway_electronics": "Télépilote robotique (4 jours)",
+      "railway_exploration": "Certification exploration longue durée (4 jours)",
+      "railway_mining": "Extraction en milieux dangereux (4 jours)",
+      "orgl": "DSM (7 jours)",
+      "polizeihubschrauber": "Licence de Pilote (7 jours)",
+      "swat": "Formation d'intervention d'élite (3 jours)",
+      "k9": "Maître chien (5 jours)",
+      "police_motorcycle": "Formation Motocycliste (3 jours)",
+      "riot_police_command": "Commandement Mobile (7 jours)",
+      "police_wasserwerfer": "Lanceur d'eau (7 jours)",
+      "riot_police_equipment": "Armurier (7 jours)",
+      "swat_physician": "Formation de médecin d'intervention (5 jours)",
+      "swat_negotiation": "Formation de négociateur (5 jours)",
+      "police_monitoring": "Surveillance et intervention (5 jours)",
+      "police_rapid_patrol": "Intervention rapide (5 jours)",
+      "criminal_investigation": "Technicien en identification criminelle (5 jours)",
+      "police_law": "Officier de police judiciaire (5 jours)",
+      "mountain_rescue": "Brevet de Sauvetage en Montagne (3 jours)",
+      "mountain_rescue_medic": "Médecine d'urgence de sauvetage en montagne (5 jours)",
+      "mountain_rescue_drone": "Formation des opérateurs de drones (5 jours)",
+      "mountain_rescue_helicopter_trailer": "Formation d'opérateur de remorque d'hélicoptère (5 jours)",
+      "intervention_pilot": "Formation Pilote d'Intervention (5 jours)",
+      "coastal_rescue": "BNSSA (5 jours)",
+      "law_enforcement_marine": "Accréditation nautique (3 jours)",
+      "airborne_firefighting": "Formation de mécanicien (5 jours)",
+      "disaster_response_command": "Commandement de crise RIISC (5 jours)",
+      "decontamination_chemicals": "Formation risques chimiques (4 jours)",
+      "fbi_bomb_tech": "Formation démineur (7 jours)",
+      "bomb_drone": "Formation pilote à distance (4 jours)",
+      "disaster_response": "Sauvetage et déblaiement (4 jours)",
+      "rescue_dogs": "Formation équipe cynophile (3 jours)",
+      "judicial_police_officer": "Agent de Police Judiciaire Adjoint (5 jours)",
+      "police_horse": "Agent équestre – Galop 5 (5 jours)"
+    }
+  }
+}

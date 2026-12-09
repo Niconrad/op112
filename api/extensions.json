@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Extensions achetables par groupe de bâtiments, avec leur prix en crédits"
+  },
+  "data": {
+    "centre_secours": {
+      "label": "Centre de secours / CPI",
+      "buildingTypes": [
+        0,
+        18
+      ],
+      "extensions": [
+        {
+          "caption": "Service de Santé et de Secours Médical",
+          "price": 100000
+        },
+        {
+          "caption": "Unité nautique",
+          "price": 500000
+        },
+        {
+          "caption": "Extension de soutien à incendie",
+          "price": 75000
+        },
+        {
+          "caption": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs",
+          "price": 300000
+        },
+        {
+          "caption": "Cellule épuisement",
+          "price": 200000
+        },
+        {
+          "caption": "Grande caserne de pompiers",
+          "price": 1000000
+        },
+        {
+          "caption": "Emplacement pour cellule",
+          "price": 100000
+        },
+        {
+          "caption": "Supports de poudre et de dioxyde de carbone",
+          "price": 200000
+        },
+        {
+          "caption": "Unités de ventilation",
+          "price": 200000
+        },
+        {
+          "caption": "Extension pour véhicule ferroviaire",
+          "price": 200000
+        },
+        {
+          "caption": "Extension pour Explorations de longues durées",
+          "price": 250000
+        },
+        {
+          "caption": "Extension pour Modules véhicule de tunnel",
+          "price": 200000
+        }
+      ]
+    },
+    "hopital": {
+      "label": "Hôpital",
+      "buildingTypes": [
+        4
+      ],
+      "extensions": [
+        {
+          "caption": "Interne général",
+          "price": 100000
+        },
+        {
+          "caption": "Chirurgien général",
+          "price": 100000
+        },
+        {
+          "caption": "Gynécologie",
+          "price": 100000
+        },
+        {
+          "caption": "Urologie",
+          "price": 100000
+        },
+        {
+          "caption": "Traumatologie",
+          "price": 100000
+        },
+        {
+          "caption": "Neurologie",
+          "price": 100000
+        },
+        {
+          "caption": "Cardiologie",
+          "price": 100000
+        },
+        {
+          "caption": "Chirurgie vasculaire",
+          "price": 100000
+        },
+        {
+          "caption": "Chirurgie thoracique",
+          "price": 100000
+        },
+        {
+          "caption": "Chirurgie digestive",
+          "price": 100000
+        },
+        {
+          "caption": "Réanimation",
+          "price": 100000
+        },
+        {
+          "caption": "Pneumologie",
+          "price": 100000
+        },
+        {
+          "caption": "Gastro-entérologie",
+          "price": 100000
+        },
+        {
+          "caption": "Dermatologie",
+          "price": 100000
+        },
+        {
+          "caption": "Ophtalmologie",
+          "price": 100000
+        },
+        {
+          "caption": "ORL",
+          "price": 100000
+        },
+        {
+          "caption": "Pédiatrie",
+          "price": 100000
+        },
+        {
+          "caption": "Psychiatrie",
+          "price": 100000
+        },
+        {
+          "caption": "Gériatrie",
+          "price": 100000
+        },
+        {
+          "caption": "Oncologie",
+          "price": 100000
+        }
+      ]
+    },
+    "ecole_pompiers": {
+      "label": "École des pompiers",
+      "buildingTypes": [
+        1
+      ],
+      "extensions": [
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 1",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 2",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 3",
+          "price": 400000
+        }
+      ]
+    },
+    "ecole_ambulanciere": {
+      "label": "École Ambulancière",
+      "buildingTypes": [
+        3
+      ],
+      "extensions": [
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 1",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 2",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 3",
+          "price": 400000
+        }
+      ]
+    },
+    "ecole_police": {
+      "label": "École de police",
+      "buildingTypes": [
+        8
+      ],
+      "extensions": [
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 1",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 2",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 3",
+          "price": 400000
+        }
+      ]
+    },
+    "poste_police": {
+      "label": "Poste de police",
+      "buildingTypes": [
+        6,
+        19
+      ],
+      "extensions": [
+        {
+          "caption": "Cellule de prison",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 2",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 3",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 4",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 5",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 6",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 7",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 8",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 9",
+          "price": 25000
+        },
+        {
+          "caption": "Unités d'enquête criminelle",
+          "price": 250000
+        },
+        {
+          "caption": "Grand poste de police",
+          "price": 1000000
+        },
+        {
+          "caption": "Grande prison",
+          "price": 200000
+        },
+        {
+          "caption": "Service de transfert des détenus",
+          "price": 200000
+        }
+      ]
+    },
+    "prison": {
+      "label": "Prison",
+      "buildingTypes": [
+        16
+      ],
+      "extensions": [
+        {
+          "caption": "Cellule de prison",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 2",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 3",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 4",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 5",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 6",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 7",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 8",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 9",
+          "price": 25000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 10",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 11",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 12",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 13",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 14",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 15",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 16",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 17",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 18",
+          "price": 50000
+        },
+        {
+          "caption": "Plus de cellules",
+          "label": "Plus de cellules 19",
+          "price": 50000
+        },
+        {
+          "caption": "Grande prison",
+          "price": 200000
+        }
+      ]
+    },
+    "crs": {
+      "label": "Compagnie de CRS",
+      "buildingTypes": [
+        11
+      ],
+      "extensions": [
+        {
+          "caption": "Surveillance de plage",
+          "price": 100000
+        },
+        {
+          "caption": "Escadron de haute montagne",
+          "price": 200000
+        }
+      ]
+    },
+    "ecole_sauvetage": {
+      "label": "École de Sauvetage",
+      "buildingTypes": [
+        25
+      ],
+      "extensions": [
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 1",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 2",
+          "price": 400000
+        },
+        {
+          "caption": "Plus de salles de cours",
+          "label": "Salle supplémentaire 3",
+          "price": 400000
+        }
+      ]
+    },
+    "heliport_sc": {
+      "label": "Héliport Sécurité Civile",
+      "buildingTypes": [
+        26
+      ],
+      "extensions": [
+        {
+          "caption": "Hangar pour hélicoptère",
+          "label": "Hélico secours (Dragon)",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour hélicoptère additionnel",
+          "label": "Hélico secours complémentaire 1",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour hélicoptère additionnel",
+          "label": "Hélico secours complémentaire 2",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour hélicoptère additionnel",
+          "label": "Hélico secours complémentaire 3",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour hélicoptère additionnel",
+          "label": "Hélico secours complémentaire 4",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour hélicoptères bombardiers d'eau",
+          "label": "HBE",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour hélicoptères bombardiers d'eau",
+          "label": "HBE complémentaire 1",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour hélicoptères bombardiers d'eau",
+          "label": "HBE complémentaire 2",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour hélicoptères bombardiers d'eau",
+          "label": "HBE complémentaire 3",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour hélicoptères bombardiers d'eau",
+          "label": "HBE complémentaire 4",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar pour avions bombardiers d'eau",
+          "label": "Avion bombardier",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour avions bombardiers d'eau",
+          "label": "Avion bombardier complémentaire 1",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour avions bombardiers d'eau",
+          "label": "Avion bombardier complémentaire 2",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour avions bombardiers d'eau",
+          "label": "Avion bombardier complémentaire 3",
+          "price": 200000
+        },
+        {
+          "caption": "Hangar supplémentaire pour avions bombardiers d'eau",
+          "label": "Avion bombardier complémentaire 4",
+          "price": 200000
+        }
+      ]
+    },
+    "riisc": {
+      "label": "R.I.I.S.C.",
+      "buildingTypes": [
+        27
+      ],
+      "extensions": [
+        {
+          "caption": "Extension d'équipement d'inondation",
+          "price": 250000
+        },
+        {
+          "caption": "Les Risques NRBC",
+          "price": 200000
+        },
+        {
+          "caption": "BMSC - Brigade Militaire de la Sécurité Civile",
+          "price": 200000
+        },
+        {
+          "caption": "USAR - Sauvetage et déblaiement",
+          "price": 200000
+        },
+        {
+          "caption": "Extension Forestière",
+          "price": 200000
+        },
+        {
+          "caption": "Emplacement de cellule supplémentaire",
+          "price": 100000
+        }
+      ]
+    },
+    "gign": {
+      "label": "GIGN",
+      "buildingTypes": [
+        28
+      ],
+      "extensions": [
+        {
+          "caption": "Équipements d'assaut",
+          "price": 200000
+        },
+        {
+          "caption": "Négociateur",
+          "price": 200000
+        }
+      ]
+    },
+    "pghm": {
+      "label": "PGHM",
+      "buildingTypes": [
+        30
+      ],
+      "extensions": [
+        {
+          "caption": "QUAD haute montagne",
+          "price": 200000
+        },
+        {
+          "caption": "Chiens de sauvetage (PGHM)",
+          "price": 350000
+        }
+      ]
+    },
+    "dag": {
+      "label": "Héliport DAG",
+      "buildingTypes": [
+        31
+      ],
+      "extensions": [
+        {
+          "caption": "Peloton de DAG - Drone",
+          "price": 200000
+        }
+      ]
+    },
+    "police_municipale": {
+      "label": "Police Municipale",
+      "buildingTypes": [
+        32
+      ],
+      "extensions": [
+        {
+          "caption": "Brigade Motorisée",
+          "price": 200000
+        },
+        {
+          "caption": "Brigade équestre",
+          "price": 200000
+        }
+      ]
+    }
+  }
+}

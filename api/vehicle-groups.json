@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "version": 1,
+    "generated": "2026-12-09",
+    "description": "Véhicules achetables par groupe de bâtiments (ordre d'affichage)"
+  },
+  "data": {
+    "centre_secours": {
+      "label": "Centre de secours / CPI",
+      "buildingTypes": [
+        0,
+        18
+      ],
+      "vehicles": [
+        0,
+        12,
+        134,
+        133,
+        1,
+        32,
+        33,
+        34,
+        25,
+        26,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        2,
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14,
+        15,
+        31,
+        78,
+        35,
+        36,
+        37,
+        38,
+        98,
+        51,
+        52,
+        53,
+        54,
+        55,
+        105,
+        106,
+        56,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        108,
+        57,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        128,
+        130,
+        131,
+        124,
+        125,
+        126,
+        127,
+        129
+      ]
+    },
+    "poste_ambulancier": {
+      "label": "Poste Ambulancier",
+      "buildingTypes": [
+        2,
+        20
+      ],
+      "vehicles": [
+        5,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "poste_police": {
+      "label": "Poste de police",
+      "buildingTypes": [
+        6,
+        19
+      ],
+      "vehicles": [
+        8,
+        19,
+        20,
+        79,
+        80,
+        81,
+        141,
+        142
+      ]
+    },
+    "helismur": {
+      "label": "Station HéliSMUR",
+      "buildingTypes": [
+        5
+      ],
+      "vehicles": [
+        9
+      ]
+    },
+    "crs": {
+      "label": "Compagnie de CRS",
+      "buildingTypes": [
+        11
+      ],
+      "vehicles": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        86,
+        87
+      ]
+    },
+    "fagn": {
+      "label": "FAGN",
+      "buildingTypes": [
+        13
+      ],
+      "vehicles": [
+        18
+      ]
+    },
+    "gendarmerie_maritime": {
+      "label": "Gendarmerie Maritime",
+      "buildingTypes": [
+        23
+      ],
+      "vehicles": [
+        49
+      ]
+    },
+    "station_sauvetage": {
+      "label": "Station de Sauvetage",
+      "buildingTypes": [
+        24
+      ],
+      "vehicles": [
+        46,
+        47,
+        48
+      ]
+    },
+    "heliport_secu_civile": {
+      "label": "Héliport Sécu Civile",
+      "buildingTypes": [
+        26
+      ],
+      "vehicles": [
+        50,
+        58,
+        59,
+        60
+      ]
+    },
+    "riisc": {
+      "label": "R.I.I.S.C.",
+      "buildingTypes": [
+        27
+      ],
+      "vehicles": [
+        61,
+        66,
+        68,
+        73,
+        109,
+        70,
+        110,
+        69,
+        111,
+        71,
+        62,
+        112,
+        63,
+        64,
+        65,
+        107,
+        67,
+        72,
+        95,
+        96,
+        97,
+        132
+      ]
+    },
+    "gign": {
+      "label": "GIGN",
+      "buildingTypes": [
+        28
+      ],
+      "vehicles": [
+        74,
+        75,
+        76
+      ]
+    },
+    "gih": {
+      "label": "GIH",
+      "buildingTypes": [
+        29
+      ],
+      "vehicles": [
+        77
+      ]
+    },
+    "pghm": {
+      "label": "PGHM",
+      "buildingTypes": [
+        30
+      ],
+      "vehicles": [
+        83,
+        86,
+        87,
+        88
+      ]
+    },
+    "dag": {
+      "label": "DAG (PGHM)",
+      "buildingTypes": [
+        31
+      ],
+      "vehicles": [
+        82,
+        84,
+        85
+      ]
+    },
+    "police_municipale": {
+      "label": "Police Municipale",
+      "buildingTypes": [
+        32
+      ],
+      "vehicles": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ]
+    }
+  }
+}
