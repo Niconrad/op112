@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 1,
+    "version": 2,
     "generated": "2026-12-09",
-    "description": "Types de véhicules : nom officiel, prix en crédits, effectifs, bâtiments, extension requise, formations, tracteurs"
+    "description": "Types de véhicules : nom officiel, prix en crédits, effectifs, bâtiments (onlyBuildingTypes : types de bâtiment autorisés si restreint), extension requise, formations (true = toutes les places libres, nombre = nombre de personnes formées requis), tracteurs"
   },
   "data": {
     "0": {
@@ -17,7 +17,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "1": {
@@ -32,7 +32,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "2": {
@@ -47,7 +47,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "3": {
@@ -62,7 +62,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "4": {
@@ -77,7 +77,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "5": {
@@ -92,7 +92,7 @@
         "poste_ambulancier"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "6": {
@@ -107,7 +107,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "7": {
@@ -122,9 +122,9 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [
-        "gw_gefahrgut"
-      ],
+      "educations": {
+        "gw_gefahrgut": true
+      },
       "tractors": null
     },
     "8": {
@@ -139,7 +139,7 @@
         "poste_police"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "9": {
@@ -154,9 +154,9 @@
         "helismur"
       ],
       "requiredExtension": null,
-      "educations": [
-        "critical_care"
-      ],
+      "educations": {
+        "critical_care": true
+      },
       "tractors": null
     },
     "10": {
@@ -171,7 +171,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "11": {
@@ -186,9 +186,9 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [
-        "elw2"
-      ],
+      "educations": {
+        "elw2": true
+      },
       "tractors": null
     },
     "12": {
@@ -203,7 +203,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "13": {
@@ -218,7 +218,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "14": {
@@ -233,9 +233,9 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [
-        "gw_hoehenrettung"
-      ],
+      "educations": {
+        "gw_hoehenrettung": true
+      },
       "tractors": null
     },
     "15": {
@@ -250,7 +250,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "16": {
@@ -267,9 +267,9 @@
       "requiredExtension": {
         "centre_secours": "Unité nautique"
       },
-      "educations": [
-        "gw_taucher"
-      ],
+      "educations": {
+        "gw_taucher": true
+      },
       "tractors": null
     },
     "17": {
@@ -286,7 +286,7 @@
       "requiredExtension": {
         "centre_secours": "Unité nautique"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         16,
         13
@@ -304,9 +304,9 @@
         "fagn"
       ],
       "requiredExtension": null,
-      "educations": [
-        "polizeihubschrauber"
-      ],
+      "educations": {
+        "polizeihubschrauber": 1
+      },
       "tractors": null
     },
     "19": {
@@ -321,9 +321,9 @@
         "poste_police"
       ],
       "requiredExtension": null,
-      "educations": [
-        "k9"
-      ],
+      "educations": {
+        "k9": true
+      },
       "tractors": null
     },
     "20": {
@@ -338,9 +338,9 @@
         "poste_police"
       ],
       "requiredExtension": null,
-      "educations": [
-        "police_motorcycle"
-      ],
+      "educations": {
+        "police_motorcycle": true
+      },
       "tractors": null
     },
     "21": {
@@ -355,7 +355,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "22": {
@@ -370,7 +370,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "23": {
@@ -385,7 +385,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "24": {
@@ -400,7 +400,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "25": {
@@ -417,7 +417,7 @@
       "requiredExtension": {
         "centre_secours": "Service de Santé et de Secours Médical"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "26": {
@@ -434,9 +434,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Santé et de Secours Médical"
       },
-      "educations": [
-        "critical_care"
-      ],
+      "educations": {
+        "critical_care": true
+      },
       "tractors": null
     },
     "27": {
@@ -451,9 +451,9 @@
         "poste_ambulancier"
       ],
       "requiredExtension": null,
-      "educations": [
-        "critical_care"
-      ],
+      "educations": {
+        "critical_care": true
+      },
       "tractors": null
     },
     "28": {
@@ -468,9 +468,9 @@
         "poste_ambulancier"
       ],
       "requiredExtension": null,
-      "educations": [
-        "critical_care"
-      ],
+      "educations": {
+        "critical_care": true
+      },
       "tractors": null
     },
     "29": {
@@ -485,9 +485,9 @@
         "poste_ambulancier"
       ],
       "requiredExtension": null,
-      "educations": [
-        "orgl"
-      ],
+      "educations": {
+        "orgl": true
+      },
       "tractors": null
     },
     "30": {
@@ -502,7 +502,7 @@
         "poste_ambulancier"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "31": {
@@ -517,7 +517,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "32": {
@@ -532,7 +532,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "33": {
@@ -547,7 +547,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "34": {
@@ -562,7 +562,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "35": {
@@ -579,7 +579,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "36": {
@@ -596,7 +596,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "37": {
@@ -613,7 +613,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "38": {
@@ -630,7 +630,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         0,
         1,
@@ -661,7 +661,7 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "40": {
@@ -676,9 +676,9 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [
-        "riot_police_command"
-      ],
+      "educations": {
+        "riot_police_command": true
+      },
       "tractors": null
     },
     "41": {
@@ -693,9 +693,9 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [
-        "riot_police_equipment"
-      ],
+      "educations": {
+        "riot_police_equipment": true
+      },
       "tractors": null
     },
     "42": {
@@ -710,7 +710,7 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "43": {
@@ -725,9 +725,9 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [
-        "police_wasserwerfer"
-      ],
+      "educations": {
+        "police_wasserwerfer": true
+      },
       "tractors": null
     },
     "44": {
@@ -742,7 +742,7 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": [
         39
       ]
@@ -759,7 +759,7 @@
         "crs"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "46": {
@@ -777,9 +777,9 @@
       "requiredExtension": {
         "crs": "Surveillance de plage"
       },
-      "educations": [
-        "coastal_rescue"
-      ],
+      "educations": {
+        "coastal_rescue": true
+      },
       "tractors": null
     },
     "47": {
@@ -797,7 +797,7 @@
       "requiredExtension": {
         "crs": "Surveillance de plage"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         46
       ]
@@ -814,9 +814,9 @@
         "station_sauvetage"
       ],
       "requiredExtension": null,
-      "educations": [
-        "ocean_navigation"
-      ],
+      "educations": {
+        "ocean_navigation": true
+      },
       "tractors": null
     },
     "49": {
@@ -831,9 +831,9 @@
         "gendarmerie_maritime"
       ],
       "requiredExtension": null,
-      "educations": [
-        "law_enforcement_marine"
-      ],
+      "educations": {
+        "law_enforcement_marine": true
+      },
       "tractors": null
     },
     "50": {
@@ -848,9 +848,9 @@
         "heliport_secu_civile"
       ],
       "requiredExtension": null,
-      "educations": [
-        "intervention_pilot"
-      ],
+      "educations": {
+        "intervention_pilot": 1
+      },
       "tractors": null
     },
     "51": {
@@ -867,9 +867,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs"
       },
-      "educations": [
-        "arff"
-      ],
+      "educations": {
+        "arff": true
+      },
       "tractors": null
     },
     "52": {
@@ -886,9 +886,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs"
       },
-      "educations": [
-        "arff"
-      ],
+      "educations": {
+        "arff": true
+      },
       "tractors": null
     },
     "53": {
@@ -905,9 +905,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs"
       },
-      "educations": [
-        "arff"
-      ],
+      "educations": {
+        "arff": true
+      },
       "tractors": null
     },
     "54": {
@@ -924,9 +924,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs"
       },
-      "educations": [
-        "arff"
-      ],
+      "educations": {
+        "arff": true
+      },
       "tractors": null
     },
     "55": {
@@ -943,9 +943,9 @@
       "requiredExtension": {
         "centre_secours": "Service de Sauvetage et de Lutte contre L'incendie des Aéronefs"
       },
-      "educations": [
-        "arff"
-      ],
+      "educations": {
+        "arff": true
+      },
       "tractors": null
     },
     "56": {
@@ -960,7 +960,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "57": {
@@ -977,7 +977,7 @@
       "requiredExtension": {
         "centre_secours": "Cellule épuisement"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "58": {
@@ -992,10 +992,10 @@
         "heliport_secu_civile"
       ],
       "requiredExtension": null,
-      "educations": [
-        "intervention_pilot",
-        "airborne_firefighting"
-      ],
+      "educations": {
+        "intervention_pilot": 1,
+        "airborne_firefighting": 1
+      },
       "tractors": null
     },
     "59": {
@@ -1010,10 +1010,10 @@
         "heliport_secu_civile"
       ],
       "requiredExtension": null,
-      "educations": [
-        "intervention_pilot",
-        "airborne_firefighting"
-      ],
+      "educations": {
+        "intervention_pilot": 1,
+        "airborne_firefighting": 1
+      },
       "tractors": null
     },
     "60": {
@@ -1028,10 +1028,10 @@
         "heliport_secu_civile"
       ],
       "requiredExtension": null,
-      "educations": [
-        "intervention_pilot",
-        "airborne_firefighting"
-      ],
+      "educations": {
+        "intervention_pilot": 1,
+        "airborne_firefighting": 1
+      },
       "tractors": null
     },
     "61": {
@@ -1046,9 +1046,9 @@
         "riisc"
       ],
       "requiredExtension": null,
-      "educations": [
-        "disaster_response_command"
-      ],
+      "educations": {
+        "disaster_response_command": true
+      },
       "tractors": null
     },
     "62": {
@@ -1065,10 +1065,10 @@
       "requiredExtension": {
         "riisc": "Les Risques NRBC"
       },
-      "educations": [
-        "decontamination_chemicals",
-        "decontamination_radiology"
-      ],
+      "educations": {
+        "decontamination_chemicals": 1,
+        "decontamination_radiology": 1
+      },
       "tractors": null
     },
     "63": {
@@ -1085,7 +1085,7 @@
       "requiredExtension": {
         "riisc": "Les Risques NRBC"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "64": {
@@ -1102,9 +1102,9 @@
       "requiredExtension": {
         "riisc": "BMSC - Brigade Militaire de la Sécurité Civile"
       },
-      "educations": [
-        "fbi_bomb_tech"
-      ],
+      "educations": {
+        "fbi_bomb_tech": true
+      },
       "tractors": null
     },
     "65": {
@@ -1121,7 +1121,7 @@
       "requiredExtension": {
         "riisc": "BMSC - Brigade Militaire de la Sécurité Civile"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         64
       ]
@@ -1138,7 +1138,7 @@
         "riisc"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "67": {
@@ -1155,7 +1155,7 @@
       "requiredExtension": {
         "riisc": "USAR - Sauvetage et déblaiement"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "68": {
@@ -1170,9 +1170,9 @@
         "riisc"
       ],
       "requiredExtension": null,
-      "educations": [
-        "rescue_dogs"
-      ],
+      "educations": {
+        "rescue_dogs": true
+      },
       "tractors": null
     },
     "69": {
@@ -1189,7 +1189,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "70": {
@@ -1206,7 +1206,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "71": {
@@ -1223,7 +1223,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "72": {
@@ -1240,7 +1240,7 @@
       "requiredExtension": {
         "riisc": "Extension Forestière"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "73": {
@@ -1255,9 +1255,9 @@
         "riisc"
       ],
       "requiredExtension": null,
-      "educations": [
-        "disaster_response"
-      ],
+      "educations": {
+        "disaster_response": true
+      },
       "tractors": null
     },
     "74": {
@@ -1272,10 +1272,10 @@
         "gign"
       ],
       "requiredExtension": null,
-      "educations": [
-        "swat",
-        "swat_physician"
-      ],
+      "educations": {
+        "swat": 5,
+        "swat_physician": 1
+      },
       "tractors": null
     },
     "75": {
@@ -1290,9 +1290,9 @@
         "gign"
       ],
       "requiredExtension": null,
-      "educations": [
-        "swat"
-      ],
+      "educations": {
+        "swat": true
+      },
       "tractors": null
     },
     "76": {
@@ -1307,9 +1307,9 @@
         "gign"
       ],
       "requiredExtension": null,
-      "educations": [
-        "swat_negotiation"
-      ],
+      "educations": {
+        "swat_negotiation": true
+      },
       "tractors": null
     },
     "77": {
@@ -1324,10 +1324,10 @@
         "gih"
       ],
       "requiredExtension": null,
-      "educations": [
-        "polizeihubschrauber",
-        "swat"
-      ],
+      "educations": {
+        "polizeihubschrauber": 2,
+        "swat": 6
+      },
       "tractors": null
     },
     "78": {
@@ -1342,7 +1342,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "79": {
@@ -1359,9 +1359,9 @@
       "requiredExtension": {
         "poste_police": "Unités d'enquête criminelle"
       },
-      "educations": [
-        "police_monitoring"
-      ],
+      "educations": {
+        "police_monitoring": true
+      },
       "tractors": null
     },
     "80": {
@@ -1378,9 +1378,9 @@
       "requiredExtension": {
         "poste_police": "Unités d'enquête criminelle"
       },
-      "educations": [
-        "criminal_investigation"
-      ],
+      "educations": {
+        "criminal_investigation": true
+      },
       "tractors": null
     },
     "81": {
@@ -1397,9 +1397,9 @@
       "requiredExtension": {
         "poste_police": "Unités d'enquête criminelle"
       },
-      "educations": [
-        "police_rapid_patrol"
-      ],
+      "educations": {
+        "police_rapid_patrol": true
+      },
       "tractors": null
     },
     "82": {
@@ -1414,10 +1414,10 @@
         "dag"
       ],
       "requiredExtension": null,
-      "educations": [
-        "polizeihubschrauber",
-        "mountain_rescue"
-      ],
+      "educations": {
+        "polizeihubschrauber": 1,
+        "mountain_rescue": 3
+      },
       "tractors": null
     },
     "83": {
@@ -1434,9 +1434,9 @@
       "requiredExtension": {
         "pghm": "QUAD haute montagne"
       },
-      "educations": [
-        "mountain_rescue"
-      ],
+      "educations": {
+        "mountain_rescue": true
+      },
       "tractors": null
     },
     "84": {
@@ -1453,9 +1453,9 @@
       "requiredExtension": {
         "dag": "Peloton de DAG - Drone"
       },
-      "educations": [
-        "mountain_rescue_drone"
-      ],
+      "educations": {
+        "mountain_rescue_drone": true
+      },
       "tractors": null
     },
     "85": {
@@ -1470,11 +1470,11 @@
         "dag"
       ],
       "requiredExtension": null,
-      "educations": [
-        "polizeihubschrauber",
-        "mountain_rescue",
-        "mountain_rescue_medic"
-      ],
+      "educations": {
+        "polizeihubschrauber": 1,
+        "mountain_rescue": 1,
+        "mountain_rescue_medic": 1
+      },
       "tractors": null
     },
     "86": {
@@ -1492,9 +1492,9 @@
       "requiredExtension": {
         "crs": "Escadron de haute montagne"
       },
-      "educations": [
-        "mountain_rescue"
-      ],
+      "educations": {
+        "mountain_rescue": true
+      },
       "tractors": null
     },
     "87": {
@@ -1512,7 +1512,7 @@
       "requiredExtension": {
         "crs": "Escadron de haute montagne"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         86
       ]
@@ -1531,9 +1531,9 @@
       "requiredExtension": {
         "pghm": "Chiens de sauvetage (PGHM)"
       },
-      "educations": [
-        "k9"
-      ],
+      "educations": {
+        "k9": true
+      },
       "tractors": null
     },
     "89": {
@@ -1550,7 +1550,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -1569,7 +1569,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -1588,7 +1588,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "92": {
@@ -1605,7 +1605,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "93": {
@@ -1622,7 +1622,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "94": {
@@ -1639,7 +1639,7 @@
       "requiredExtension": {
         "centre_secours": "Service de Santé et de Secours Médical"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -1658,7 +1658,7 @@
       "requiredExtension": {
         "riisc": "Extension Forestière"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "96": {
@@ -1675,7 +1675,7 @@
       "requiredExtension": {
         "riisc": "Extension Forestière"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "97": {
@@ -1692,7 +1692,7 @@
       "requiredExtension": {
         "riisc": "Extension Forestière"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "98": {
@@ -1709,7 +1709,7 @@
       "requiredExtension": {
         "centre_secours": "Extension de soutien à incendie"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         0,
         1,
@@ -1741,7 +1741,7 @@
       "requiredExtension": {
         "centre_secours": "Unités de ventilation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "100": {
@@ -1758,7 +1758,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "101": {
@@ -1775,7 +1775,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -1794,7 +1794,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "103": {
@@ -1811,7 +1811,7 @@
       "requiredExtension": {
         "centre_secours": "Supports de poudre et de dioxyde de carbone"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "104": {
@@ -1828,7 +1828,7 @@
       "requiredExtension": {
         "centre_secours": "Emplacement pour cellule"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "105": {
@@ -1845,7 +1845,7 @@
       "requiredExtension": {
         "centre_secours": "Unités de ventilation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         0,
         1,
@@ -1877,7 +1877,7 @@
       "requiredExtension": {
         "centre_secours": "Supports de poudre et de dioxyde de carbone"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         0,
         1,
@@ -1909,7 +1909,7 @@
       "requiredExtension": {
         "riisc": "USAR - Sauvetage et déblaiement"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         73
       ]
@@ -1928,7 +1928,7 @@
       "requiredExtension": {
         "centre_secours": "Cellule épuisement"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "109": {
@@ -1945,7 +1945,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         73
       ]
@@ -1964,7 +1964,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         73
       ]
@@ -1983,7 +1983,7 @@
       "requiredExtension": {
         "riisc": "Extension d'équipement d'inondation"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         73
       ]
@@ -2002,7 +2002,7 @@
       "requiredExtension": {
         "riisc": "Les Risques NRBC"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         73
       ]
@@ -2021,9 +2021,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [
-        "railway_fire"
-      ],
+      "educations": {
+        "railway_fire": true
+      },
       "tractors": null
     },
     "114": {
@@ -2040,9 +2040,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [
-        "railway_fire"
-      ],
+      "educations": {
+        "railway_fire": true
+      },
       "tractors": null
     },
     "115": {
@@ -2059,7 +2059,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -2078,7 +2078,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         56
       ]
@@ -2097,7 +2097,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         113,
         114,
@@ -2132,7 +2132,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         113,
         114
@@ -2152,7 +2152,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour véhicule ferroviaire"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         113,
         114
@@ -2172,9 +2172,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [
-        "railway_exploration"
-      ],
+      "educations": {
+        "railway_exploration": true
+      },
       "tractors": null
     },
     "121": {
@@ -2191,9 +2191,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [
-        "railway_exploration"
-      ],
+      "educations": {
+        "railway_exploration": true
+      },
       "tractors": null
     },
     "122": {
@@ -2210,9 +2210,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [
-        "railway_mining"
-      ],
+      "educations": {
+        "railway_mining": true
+      },
       "tractors": null
     },
     "123": {
@@ -2229,9 +2229,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [
-        "railway_electronics"
-      ],
+      "educations": {
+        "railway_electronics": true
+      },
       "tractors": null
     },
     "124": {
@@ -2248,7 +2248,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Modules véhicule de tunnel"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "125": {
@@ -2265,7 +2265,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Modules véhicule de tunnel"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "126": {
@@ -2282,7 +2282,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Modules véhicule de tunnel"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "127": {
@@ -2299,7 +2299,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Modules véhicule de tunnel"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "128": {
@@ -2316,9 +2316,9 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [
-        "railway_electronics"
-      ],
+      "educations": {
+        "railway_electronics": true
+      },
       "tractors": null
     },
     "129": {
@@ -2335,7 +2335,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Modules véhicule de tunnel"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "130": {
@@ -2352,7 +2352,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         128
       ]
@@ -2371,7 +2371,7 @@
       "requiredExtension": {
         "centre_secours": "Extension pour Explorations de longues durées"
       },
-      "educations": [],
+      "educations": {},
       "tractors": [
         123
       ]
@@ -2390,7 +2390,7 @@
       "requiredExtension": {
         "riisc": "Extension Forestière"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "133": {
@@ -2405,7 +2405,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "134": {
@@ -2420,7 +2420,7 @@
         "centre_secours"
       ],
       "requiredExtension": null,
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "135": {
@@ -2435,9 +2435,9 @@
         "police_municipale"
       ],
       "requiredExtension": null,
-      "educations": [
-        "judicial_police_officer"
-      ],
+      "educations": {
+        "judicial_police_officer": true
+      },
       "tractors": null
     },
     "136": {
@@ -2452,9 +2452,9 @@
         "police_municipale"
       ],
       "requiredExtension": null,
-      "educations": [
-        "k9"
-      ],
+      "educations": {
+        "k9": true
+      },
       "tractors": null
     },
     "137": {
@@ -2471,9 +2471,9 @@
       "requiredExtension": {
         "police_municipale": "Brigade Motorisée"
       },
-      "educations": [
-        "judicial_police_officer"
-      ],
+      "educations": {
+        "judicial_police_officer": true
+      },
       "tractors": null
     },
     "138": {
@@ -2490,9 +2490,9 @@
       "requiredExtension": {
         "police_municipale": "Brigade Motorisée"
       },
-      "educations": [
-        "police_motorcycle"
-      ],
+      "educations": {
+        "police_motorcycle": true
+      },
       "tractors": null
     },
     "139": {
@@ -2509,9 +2509,9 @@
       "requiredExtension": {
         "police_municipale": "Brigade Motorisée"
       },
-      "educations": [
-        "police_motorcycle"
-      ],
+      "educations": {
+        "police_motorcycle": true
+      },
       "tractors": null
     },
     "140": {
@@ -2528,9 +2528,9 @@
       "requiredExtension": {
         "police_municipale": "Brigade équestre"
       },
-      "educations": [
-        "police_horse"
-      ],
+      "educations": {
+        "police_horse": true
+      },
       "tractors": null
     },
     "141": {
@@ -2544,10 +2544,13 @@
       "buildingGroups": [
         "poste_police"
       ],
+      "onlyBuildingTypes": [
+        6
+      ],
       "requiredExtension": {
         "poste_police": "Service de transfert des détenus"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     },
     "142": {
@@ -2561,10 +2564,13 @@
       "buildingGroups": [
         "poste_police"
       ],
+      "onlyBuildingTypes": [
+        6
+      ],
       "requiredExtension": {
         "poste_police": "Service de transfert des détenus"
       },
-      "educations": [],
+      "educations": {},
       "tractors": null
     }
   }
